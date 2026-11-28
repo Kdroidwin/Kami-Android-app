@@ -1,6 +1,6 @@
 # Kami-Android-app
 おすすめ　アプリ集
-- [ブログのアプリ集](https://kdroidwin.hatenablog.com/entry/2023/09/05/105304) - 初心者向け記事
+- [ブログ](https://kdroidwin.hatenablog.com/) 
 - [Codebergリポジトリ](https://codeberg.org/Kdroidwin/Kami-Android-app) - バックアップ
 - [予備のGitFlicリポジトリ](https://gitflic.ru/project/kdroidwin/kami-android-app) - バックアップ
 - [予備のGithubリポジトリ](https://github.com/Kdroidwin/Kami-Android-app) - バックアップ
