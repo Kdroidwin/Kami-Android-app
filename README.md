@@ -184,7 +184,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 ## 音楽
 
 
-- [SimpMusic](https://github.com/maxrave-dev/SimpMusic) ⭐️- YouTube Music の非公式クライアント。広告なし、バックグラウンド再生、ダウンロード可。SponsorBlock、ReturnYouTubeDislike などあり。
+- [SimpMusic](https://github.com/maxrave-dev/SimpMusic) ⭐️- YouTube Music の非公式クライアント。広告なし、バックグラウンド再生、ダウンロード可。SponsorBlock、ReturnYouTubeDislike などあり。フォークの[SimpleMusic](https://github.com/Loukious/SimpleMusic)もおすすめ
 - [ArchiveTune](https://github.com/rukamori/ArchiveTune) `TD`- YouTube Musicの非公式クライアント。見た目や細かい設定、ローカル音源も重視している。
 - [BitChord](https://github.com/kushagrasinghx/BitChord)⭐️`TD`- YouTube Musicの非公式クライアント　AppleMusicのデザインにインスピレーションを得ている。
 - [Metrolist](https://github.com/MetrolistGroup/Metrolist) `TD`- YouTube Musicの非公式クライアント　
