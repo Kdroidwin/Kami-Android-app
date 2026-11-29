@@ -211,9 +211,9 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Iceraven-OLED](https://github.com/GoodyOG/Iceraven-OLED)⭐️`TD` - Firefox の機能強化版 Iceraven の OLED 版。ホーム画面ショートカットが優秀。
 - [Bare Browser](https://github.com/BareBrowser/bare-browser) `TD`- 拡張機能対応したプライバシー重視のブラウザ uBlock Originを標準搭載 バックグラウンド再生対応
 - [Brave](https://github.com/brave/brave-browser)  `TD`- 広告ブロック機能がある。BATやAI機能なども備えている。[調整ガイド](https://www.reddit.com/r/MorpheApp/comments/1y5x2sn/expert_patch_guide_how_i_got_brave_true_origin/)
-- [berry browser](https://play.google.com/store/apps/details?id=jp.ejimax.berrybrowser) `Proprietary,TD`- 候補。
 - [Vivaldi](https://vivaldi.com/android/)  `Proprietary,TD`- カスタマイズ性の高いブラウザ。拡張機能対応。PC版Vivaldiとブックマークなどを同期できる。
-- [WebLibre](https://github.com/FaFre/WebLibre) ⭐️- 候補。
+- [WebLibre](https://github.com/FaFre/WebLibre) ⭐️- Firefoxをベースに、コンテナ・Tor・VPN・広告ブロック・ローカル検索などを統合した高機能ブラウザ。
+- [berry browser](https://play.google.com/store/apps/details?id=jp.ejimax.berrybrowser) `Proprietary,TD`- 操作性とUI調整豊富なブラウザ。
 - [Feeder](https://github.com/spacecowboy/Feeder) ⭐️- RSSリーダー。全文表示が可能。ブロックリスト対応。
 - [Native Alpha](https://github.com/cylonid/NativeAlphaForAndroid)`TD` - WebViewを利用したブラウザ。広告ブロック可能。
 - [Select Text to Search](https://f-droid.org/ja/packages/me.zhanghai.android.textselectionwebsearch/) - Androidのテキスト選択メニューにウェブ検索を追加する。
