@@ -183,7 +183,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 ## 音楽
 
-- [OuterTune](https://github.com/DD3Boh/OuterTune) `TD`- InnerTune の強化フォーク。高度なアカウント同期、ローカルメディア再生、複数キュー、新UI。
+
 - [SimpMusic](https://github.com/maxrave-dev/SimpMusic) ⭐️- YouTube Music の非公式クライアント。広告なし、バックグラウンド再生、ダウンロード可。SponsorBlock、ReturnYouTubeDislike などあり。
 - [ArchiveTune](https://github.com/rukamori/ArchiveTune) `TD`- YouTube Musicの非公式クライアント。見た目や細かい設定、ローカル音源も重視している。
 - [BitChord](https://github.com/kushagrasinghx/BitChord)⭐️`TD`- YouTube Musicの非公式クライアント　AppleMusicのデザインにインスピレーションを得ている。
