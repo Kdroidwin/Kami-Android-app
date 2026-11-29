@@ -210,6 +210,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Tor browser](https://www.torproject.org/ja/download/#android) `TD`- オニオンルーティングで通信を多段リレーし、匿名化できるブラウザ。ダークウェブにもアクセス可能。
 - [Iceraven-OLED](https://github.com/GoodyOG/Iceraven-OLED)⭐️`TD` - Firefox の機能強化版 Iceraven の OLED 版。ホーム画面ショートカットが優秀。
 - [Bare Browser](https://github.com/BareBrowser/bare-browser) `TD`- 拡張機能対応したプライバシー重視のブラウザ uBlock Originを標準搭載 バックグラウンド再生対応
+- [Brave](https://github.com/brave/brave-browser)  `TD`- 広告ブロック機能がある。BATやAI機能なども備えている。[調整ガイド](https://www.reddit.com/r/MorpheApp/comments/1y5x2sn/expert_patch_guide_how_i_got_brave_true_origin/)
 - [berry browser](https://play.google.com/store/apps/details?id=jp.ejimax.berrybrowser) `Proprietary,TD`- 候補。
 - [Vivaldi](https://vivaldi.com/android/)  `Proprietary,TD`- カスタマイズ性の高いブラウザ。拡張機能対応。PC版Vivaldiとブックマークなどを同期できる。
 - [WebLibre](https://github.com/FaFre/WebLibre) ⭐️- 候補。
