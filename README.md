@@ -121,7 +121,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 - [YouTube Morphe](https://morphe.software/) ⭐️ `TD`- YouTube Revancedの元貢献者が作成した新たなYouTube非公式アプリ。安定している。広告なし、バックグラウンド再生、PiP、SponsorBlock機能など。非rootユーザーは ReVanced/GmsCore のインストールが必須。
 - [NewTube](https://github.com/aleixrodriala/newtube) `TD`- SmartTubeをベースにした非公式のAndroid向けYouTubeクライアント。UIが公式YouTubeアプリとよく似ている。スマホ・タブレット向けの操作画面に、バックグラウンド再生、ミニプレーヤー、ピクチャーインピクチャー、動画のオフライン保存などを追加。
-- [PipePipe](https://github.com/InfinityLoop1308/PipePipe)⭐️ - NewPipe のフォーク。アカウントなしでYouTubeやニコニコ、Bilibiliなどが見れる。SponsorBlock機能あり。
+- [PipePipe](https://github.com/InfinityLoop1308/PipePipe)⭐️⭐️ - NewPipe のフォーク。アカウントなしでYouTubeやニコニコ、Bilibiliなどが見れる。SponsorBlock機能あり。
 - [nicoid Re](https://github.com/chikuwadon/nicoid-re-patches) `TD` -  現在のニコニコ動画の仕様に対応させたnicoid動画プレイヤー
 - [MISSPipe](https://codeberg.org/Kdroidwin/MISSPipe)⭐️ `TD`- MISSAVやPornhub、KiSSJAV ,85poなどを自由に閲覧できる
 - [Tubular Revived](https://github.com/feuerswut/Tubular-Revived) - NewPipe フォーク。SponsorBlock と RYD 対応。
@@ -160,8 +160,8 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [YTDLnis](https://github.com/deniscerri/ytdlnis) - yt-dlp のGUI版。動画ダウンローダー。SealPlusよりダウンロード設定が豊富。SponsorBlock対応。
 - [PikPak](https://mypikpak.com/en-US) `Proprietary,TD`⚠️⚠️- 6GBまで無料のオンラインクラウドストレージ。torrentサイトのマグネットリンクからアップロードなしで6GBまでダウンロード可能。フォルダごとのダウンロード使わなければウェブ版で代用可能。TorBoxを試すことも推奨する。
 - [Nextcloud](https://apps.nextcloud.com/apps/android_nextcloud_app) - オープンソースのクラウドストレージおよびファイル共有プラットフォーム。自分のサーバーにインストールして使える。NASを使う手もある。
-- [MiXplorer](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-hootanparsa/)⭐️`Proprietary,TD` - 圧縮解凍、FTP、SMB、HTTPサーバー、nomedia作成、無限タブ、クラウドストレージ、USB OTG対応など、非常に高機能なファイラー。
-- [MiXplorer Beta](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-beta/)⭐️`Proprietary,TD` - MiXplorer の beta版。
+- [MiXplorer](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-hootanparsa/)⭐️⭐️`Proprietary,TD` - 圧縮解凍、FTP、SMB、HTTPサーバー、nomedia作成、無限タブ、クラウドストレージ、USB OTG対応など、非常に高機能なファイラー。
+- [MiXplorer Beta](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-beta/)⭐️⭐️`Proprietary,TD` - MiXplorer の beta版。
 - [MixArchive](https://www.apkmirror.com/apk/hootan-parsa/mix-archive/)`Proprietary,TD` - MiXplorer でzipファイル等を開くアドオン。
 - [MixTagger](https://www.apkmirror.com/apk/hootan-parsa/mix-tagger/) `Proprietary,TD`- 動画や音楽にタグ付けできるアドオン。
 - [Folder Sync](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) `Proprietary,TD`- ファイル同期アプリ。フォルダを定期的にSDカードやクラウドへコピーできる。MiXplorerの自動タスクから似たようなことができるため、必須ではない。
@@ -258,8 +258,8 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Copy SMS Code - OTP Helper](https://f-droid.org/packages/io.github.jd1378.otphelper/) - 通知を読み取って、通知からOTPとコードを自動的にコピーできる。
 
 ## メール
-- [Tuta](https://f-droid.org/ja/packages/de.tutao.tutanota/) ⭐️- 最も安全な電子メールサービスを自称する。
-- [Proton Mail](https://github.com/ProtonMail/android-mail) ⭐️`TD` 🔍- プライバシー重視の暗号化メールサービス。
+- [Tuta](https://f-droid.org/ja/packages/de.tutao.tutanota/) ⭐️⭐️- 最も安全な電子メールサービスを自称する。
+- [Proton Mail](https://github.com/ProtonMail/android-mail) ⭐️⭐️`TD` 🔍- プライバシー重視の暗号化メールサービス。
 - [You Have Mail](https://github.com/LeanderBB/you-have-mail) - Google Play サービス(GMS)のプッシュ通知が使えない環境で Proton Mail の新着メールを通知したい人向け。
 - [ThunderBird](https://github.com/thunderbird/thunderbird-android/releases) ⭐️`TD` - メールアプリ。
 - [OpenKeychain](https://www.openkeychain.org/) - メールのエンドツーエンド暗号化。
@@ -268,10 +268,10 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 ## 本
 
-- [Kahon](https://github.com/AmanoTeam/Kahon) - tachiyomi の後継であるmihonのフォーク。漫画を無料で読めるアプリ。自炊したものやネット上などから漫画を読める。mihonとは異なりプライバシーを重視している。レート制限を無視できる。  
+- [Kahon](https://github.com/AmanoTeam/Kahon) ⭐️- tachiyomi の後継であるmihonのフォーク。漫画を無料で読めるアプリ。自炊したものやネット上などから漫画を読める。mihonとは異なりプライバシーを重視している。レート制限を無視できる。  
   TachiyomiSY、aniyomiなどのフォークもある。
 - [tachiyomi J2K](https://github.com/Jays2Kings/tachiyomiJ2K) `TD` - tachiyomi フォーク。動的カテゴリー、漫画情報編集、ライブラリでの並び替え、自動移行、ソースごとのカスタムUAなど。
-- [Yōkai](https://github.com/null2264/yokai)⭐️`TD`  - TachiyomiJ2K のフォーク。NSFW/SFW ライブラリフィルターやローカルソースのメタデータ編集も可能。
+- [Yōkai](https://github.com/null2264/yokai)⭐️⭐️`TD`  - TachiyomiJ2K のフォーク。NSFW/SFW ライブラリフィルターやローカルソースのメタデータ編集も可能。
 - [keiyoushi extensions](https://github.com/keiyoushi/extensions) ⭐️`TD` - tachiyomi / Mihon の拡張機能レポジトリ。
 - [Pupil](https://github.com/tom5079/Pupil) `TD` - hitomi ビューアー。
 - [Novelty](https://github.com/L4Ph/Novelty) `TD`-小説家になろう・カクヨムに対応したビューアー デザインや機能も良い。
@@ -351,7 +351,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 ## キーボード/ ボタンマッパー
 
 - [Key Mapper](https://f-droid.org/ja/packages/io.github.sds100.keymapper/)⭐️ - 物理キーにショートカットを割り当てられる。Button Mapperでは有料の部分も無料で使える。
-- [スミレ](https://github.com/KazumaProject/JapaneseKeyboard) ⭐️ - プライバシー、カスタマイズ性を重視したキーボードアプリ。
+- [スミレ](https://github.com/KazumaProject/JapaneseKeyboard) ⭐️⭐️ - プライバシー、カスタマイズ性を重視したキーボードアプリ。
 - [Bluetooth Remote ](https://gitlab.com/Atharok/BtRemote) -　スマホをAndroidTV用のリモコンに
 - [Tapbar](https://github.com/Earendel-lab/Tapbar) `TD`- ステータスバーや画面上の好きな場所にタップ領域を作り、アプリ起動やクイック操作を割り当てられるアプリ。たとえばステータスバーをタップしてページの先頭・末尾へ移動する操作も設定でき、タップ・ダブルタップ・長押し・スワイプなどに100種類以上の操作を割り当てられる。
 
@@ -415,7 +415,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 ## 天気
 - [Breezy Weather](https://github.com/breezy-weather/breezy-weather) ⭐️- OSSでデザインが美しい天気アプリ。F-Droid版では気象庁のデータが使えない。
-- [Expressive Weather](https://github.com/nemy-new/Expressive-Weather/) `TD`- 気象庁のデータ等を利用した天気アプリ。高精度気象レーダーを備えている。Material 3 Expressive デザイン
+- [Expressive Weather](https://github.com/nemy-new/Expressive-Weather/) ⭐️`TD`- 気象庁のデータ等を利用した天気アプリ。高精度気象レーダーを備えている。Material 3 Expressive デザイン
 
 ## 電卓
 - [Opencalc](https://f-droid.org/ja/packages/com.darkempire78.opencalculator/) - シンプルな電卓。あのアプリのようにFacebookいいねボタンがないので良い。
@@ -495,7 +495,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 
 ## マップ関連
-- [Vela Maps](https://github.com/PimpinPumpkin/Vela) ⭐️`TD`- Google マップの見た目・便利さを残しつつGoogleマップを、GMS・Googleアカウントなしで使えるようにした、プライバシー重視のGoogleマップ代替アプリ
+- [Vela Maps](https://github.com/PimpinPumpkin/Vela) ⭐️⭐️`TD`- Google マップの見た目・便利さを残しつつGoogleマップを、GMS・Googleアカウントなしで使えるようにした、プライバシー重視のGoogleマップ代替アプリ
 - [GMaps WV](https://f-droid.org/en/packages/us.spotco.maps/) ⭐️ - プライバシーに配慮したGoogleマップアプリ。WebViewを利用。
 - [Gmaps A](https://github.com/Kdroidwin/GmapsA) `TD`- Gmaps WV の補助アプリ ウィジェット機能を追加する
 - [Velawi](https://github.com/Kdroidwin/VelaWi) `TD`- Vela Maps の補助アプリ ウィジェット機能を追加する
@@ -511,7 +511,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 ## セキュリティ
 
-- [KeePassDX](https://www.keepassdx.com/) - オープンソースのオフラインパスワードマネージャー。
+- [KeePassDX](https://www.keepassdx.com/) ⭐️- オープンソースのオフラインパスワードマネージャー。
 - [Bitwarden](https://github.com/bitwarden/android) 🔍⭐️- オープンソースのクラウドパスワードマネージャー。ローカル保存型のKeePassDXを正しく運用すればややセキュリティは上回る可能性があるが、使いやすさはこちらのほうが上。
 - [Keyguard for Bitwarden](https://github.com/AChep/keyguard-app) - Bitwarden の Android クライアント。アプリの UX とパフォーマンスに重点を置きつつ、公式 Bitwarden Android アプリが持つすべての機能をサポートする。ただし公式実装との差異があるため、セキュリティは劣る可能性がある。
 - [Aegis](https://github.com/beemdevelopment/Aegis) ⭐️- 2FA（二要素認証）アプリ。セキュリティと使いやすさ、良いUIを兼ねそろえている。他のデバイスと同期したい方は Proton Authenticator やEnte Authを勧める。
