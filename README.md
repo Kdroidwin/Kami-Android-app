@@ -243,10 +243,10 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Aliucord](https://github.com/Aliucord/Manager/) `TD` - Discord の非公式改造クライアント。UIは公式と同じ。カスタムプラグイン、複製アカウント、AMOLEDブラックテーマ、メッセージお気に入り、翻訳機能など。
 - [Kettu](https://github.com/C0C0B01/Kettu) `TD` - Discord の非公式改造クライアント。Vendetta のフォークである Bunny のさらにフォーク。Aliucord と違い最新。kettuManager からインストール。
 - [Nagram](https://github.com/NextAlone/Nagram) `TD` - NekogramX のフォーク。Telegram の非公式クライアント。翻訳機能あり。
+- [NagramXTurbo](https://github.com/temporaryna/NagramXTurbo) `TD` - Nagram X のフォーク。Telegram の非公式クライアント。隠しチャット、iOS風入力バー、ダウンロード高速化、独自アイコン・フォント設定、削除メッセージ保存などの追加機能あり。
 - [Forkgram](https://f-droid.org/ja/packages/org.forkgram.messenger/) - Telegram公式フォークの候補。
-- [Telespeed](https://github.com/Xposed-Modules-Repo/io.github.tehcneko.telespeed) `TD` - Telegram のダウンロード速度制限解除。
-- [Killergram](https://github.com/Xposed-Modules-Repo/com.shatyuka.killergram) `TD` - Telegram のスポンサー付きメッセージを削除する Android Xposed モジュール。
-- [LIME](https://github.com/Chipppppppppp/LIME) `TD` - LINE の広告削除、タブ削除、アプリ内ブラウザ無効化、既読をつけない機能など。
+- [Telegami](https://github.com/aoya111/Telegami) `TD` - Telegram およびその派生クライアント向けの LSPosed モジュール。既読・オンライン・入力中・ストーリー閲覧状態の非表示、削除・編集済みメッセージの表示、ダウンロード高速化などの追加機能あり。
+- [LIMEs](https://github.com/2b-zipper/LIMEs) `TD` - LINE の広告削除、タブ削除、アプリ内ブラウザ無効化、既読をつけない機能など。
 - [Knot](https://github.com/2b-zipper/Knot) `TD`⭐️-LINEの広告削除　タブ削除、アプリ内ブラウザ無効　など
 - [SimpleX Chat](https://f-droid.org/en/packages/chat.simplex.app/)- プライバシー重視のメッセージアプリ。
 - [OctoDroid](https://f-droid.org/ja/packages/com.gh4a/) - GitHub クライアント。
