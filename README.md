@@ -399,7 +399,6 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Gadgetbridge](https://gadgetbridge.org/) - ベンダーアプリ(Sony Sound Connectなど)を必要とせずに、スマートウォッチ、ヘッドフォン、イヤホンなどのさまざまなガジェットをペアリングして管理できる、無料のオープンソースアプリ。
 - [Extinguish](https://github.com/Moderpach/Extinguish) `TD`- 端末で画面がオフの状態でも他のアプリを動かし続けるためのアプリ。
 - [Hail](https://f-droid.org/packages/com.aistra.hail/) - アプリの停止・サスペンドを柔軟に実行できる。バックグラウンドで不要に動き続けるアプリを効率よく制御し、バッテリー消費やリソース使用を抑える。Greenifyなどと似ているがこちらの方が最新OS向けで高機能かつ高性能。
-- [NoMoreBackground](https://github.com/adil192/no_more_background) - アプリのバックグラウンド管理
 - [DAVx5](https://www.davx5.com/) - カレンダーや連絡先、タスクを同期する
 - [phyphox](https://phyphox.org/) - スマホを物理実験用の測定器にできる。
 
