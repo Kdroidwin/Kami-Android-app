@@ -345,6 +345,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Tasker](https://tasker.joaoapps.com) ⚠️`Proprietary,TD`- 色々なことを自動化出来る。特定の座標を指定するプラグインあり。
 - [TaskErsettings](https://github.com/joaomgcd/TaskerSettings) `Proprietary,TD`- Taskerのヘルパーアプリ
 - [OpenTasker](https://github.com/SysAdminDoc/OpenTasker)  `TD`- TaskerのOSS代替 無料 安全性も高い
+- [白い熊 自由作業盤](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban) `TD` - OpenTaskerをベースに、多数の独自機能を追加したAndroid向け自動化アプリ。Taskerのように、アプリ起動・通知・時刻・端末の状態などをトリガーにして、さまざまな操作を自動実行できる。Shizuku連携によるアプリの凍結・解除や壁紙変更、227種類以上のアクション、オフラインOCRなどにも対応。
 - [FRep2](https://play.google.com/store/apps/details?id=com.x0.strai.secondfrep) ⚠️`Proprietary,TD`- タッチ操作を記録・再生できるマクロツール。
 - [GKD](https://github.com/gkd-kit/gkd) `TD`- 画面を見て、条件に合うボタンを自動で押す。たとえば 『スキップ』が出たら自動で押すことができる。
 
