@@ -466,7 +466,9 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Scrib](https://github.com/23rd/Scrib) `TD`⭐️-Whisper音声モデルを使用してオフラインで文字起こしを行う。ボイスキーボードとしても利用可能
 
 ## 電話
-- [Spam Call Blocker](https://github.com/adamff-dev/spam-call-blocker-app) `TD` -国際電話や迷惑電話などをブロック　TruecallerAPI,Unknownphone API,Tellows APIを活用
+
+- [Spam Call Blocker](https://github.com/adamff-dev/spam-call-blocker-app) `TD` - 国際電話・迷惑電話などをブロック。Truecaller API、UnknownPhone API、Tellows APIを活用し、複数のデータベースと照合して迷惑電話を判定。手動番号検索や自動着信拒否に対応。
+- [CallShield](https://github.com/SysAdminDoc/CallShield) `TD` - 迷惑電話・SMSを検出、ブロック。機械学習（端末内ML）や30以上の検出レイヤー、5万件以上の電話番号データベースを活用。番号の手動ブロック、ホワイトリスト、非通知・番号範囲などの細かなブロックルールにも対応。
 - [Fossify Phone](https://github.com/FossifyOrg/Phone) - プライバシー重視でシンプルな電話アプリ
 
 
