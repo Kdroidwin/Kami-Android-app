@@ -189,7 +189,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [BitChord](https://github.com/kushagrasinghx/BitChord)⭐️`TD`- YouTube Musicの非公式クライアント　AppleMusicのデザインにインスピレーションを得ている。
 - [Metrolist](https://github.com/MetrolistGroup/Metrolist) `TD`- YouTube Musicの非公式クライアント　
 - [echo](https://kdroidwin.hatenablog.com/entry/2025/07/30/145603) `TD`- YouTube Music などに対応した音楽プレイヤー。
-- [MusicBeatSP](https://github.com/Kdroidwin/MusicBeatSP) ⭐️`TD`- AppleMusicやMusicoletにインスピレーションを得たローカル音楽に焦点をあてたBitChordやMusicBeatのフォーク シンプルかつカスタマイズ性も高い。ReplayGain、パラメトリックイコライザーや複数キューやタグ管理に対応。AI歌詞作成やAIムード解析、ネイティブDSEE HXなども対応。 YouTube,radiko,音泉,Navidrome、CD取り込み対応。歌詞ソースや1文字ごとの同期歌詞を自動歌詞取得も可能
+- [MusicBeatSP](https://github.com/Kdroidwin/MusicBeatSP) ⭐️⭐️`TD`- AppleMusicやMusicoletにインスピレーションを得たローカル音楽に焦点をあてたBitChordやMusicBeatのフォーク シンプルかつカスタマイズ性も高い。ReplayGain、パラメトリックイコライザーや複数キューやタグ管理に対応。AI歌詞作成やAIムード解析、ネイティブDSEE HXなども対応。 YouTube,radiko,音泉,Navidrome、CD取り込み対応。歌詞ソースや1文字ごとの同期歌詞を自動歌詞取得も可能
 - [Musicolet](https://play.google.com/store/apps/details?id=in.krosbits.musicolet) `Proprietary,TD`- シンプルでカスタマイズ性も高い使いやすい音楽再生プレイヤー。設定のバックアップ、曲への画像埋め込み、イヤホンボタンのカスタマイズなどが可能。
 - [Poweramp](https://play.google.com/store/apps/details?id=com.maxmpz.audioplayer&hl=ja&gl=US) `Proprietary,TD`- カスタマイズ豊富な音楽プレイヤー。Musicolet と人気を二分している。
 - [Oto Music](https://play.google.com/store/apps/details?id=com.piyush.music&hl=en_US)`Proprietary,TD` - シンプルで使いやすい音楽再生プレイヤー
@@ -306,6 +306,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [RealSR -NCNN(RealSR BigImage)](https://github.com/tumuyan/RealSR-NCNN-Android) ⭐️`TD` - Waifu2x-NCNN、SRMD-NCNN、RealCUGAN-NCNN、RealSR-NCNN、Real-ESRGAN、Anime4KCPP ベース。使い方は難しいが高機能で、ローカルで動く Android 最強クラスのアップスケーラー。
 - [LibreCuts](https://github.com/tharunbirla/LibreCuts) -動画編集アプリ
 - [FFmpegGUI](https://github.com/marcomorosi06/FFmpegGUI) `TD`- FFmpegのGUI版
+- [CapCraft](https://github.com/artcraft-android/capcraft-android) `TD`- CapCutのOSS代替 優秀な動画編集アプリ
 
 ## APK関連
 
