@@ -396,13 +396,19 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Fake Step Writer](https://github.com/ayshishannidhya/fake-step-writer) `TD`- Health Connectに歩数データを書き込む権限を使って、偽の歩数レコードを作る。ソースコードは公開されている。
 - [Volume Styles](https://play.google.com/store/apps/details?id=com.tombayley.volumepanel&hl=ja&gl=US)⚠️`Proprietary,TD` - 音量調節パネルのデザインを変更。iOS やMIUIなどの見た目も可能。大きさや色を変更したり自作テーマも可能。ただし一部機種はイヤホン接続時のポップアップのときは変更されない。
 - [NotiFilter](https://github.com/BURG3R5/NotiFilter) - 通知を自動でフィルタリングするツール。通知を自動タップや自動スワイプするツール。有料のBuzzKill の代替。低バッテリー・低メモリ消費。
-- [Gadgetbridge](https://gadgetbridge.org/) - ベンダーアプリ(Sony Sound Connectなど)を必要とせずに、スマートウォッチ、ヘッドフォン、イヤホンなどのさまざまなガジェットをペアリングして管理できる、無料のオープンソースアプリ。
+
 - [Extinguish](https://github.com/Moderpach/Extinguish) `TD`- 端末で画面がオフの状態でも他のアプリを動かし続けるためのアプリ。
 - [Hail](https://f-droid.org/packages/com.aistra.hail/) - アプリの停止・サスペンドを柔軟に実行できる。バックグラウンドで不要に動き続けるアプリを効率よく制御し、バッテリー消費やリソース使用を抑える。Greenifyなどと似ているがこちらの方が最新OS向けで高機能かつ高性能。
 - [DAVx5](https://www.davx5.com/) - カレンダーや連絡先、タスクを同期する
 - [phyphox](https://phyphox.org/) - スマホを物理実験用の測定器にできる。
 
+## ガジェット管理
+
+- [Gadgetbridge](https://gadgetbridge.org/) - ベンダーアプリ(Sony Sound Connectなど)を必要とせずに、スマートウォッチ、ヘッドフォン、イヤホンなどのさまざまなガジェットをペアリングして管理できる、無料のオープンソースアプリ。
+- [PairFree](https://github.com/Omega-Destroyer/PairFree) `TD` - メーカー純正アプリを必要とせずに、Sony、Bose、JBL、Samsung、Appleなど、さまざまなメーカーのワイヤレスイヤホンやヘッドフォンを一元管理・設定できる、無料のオープンソースアプリ。イコライザーやノイズキャンセリング、タッチ操作などの機能を管理できる。
+
 ## AI
+
 
 - [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) `TD`- インターネット接続を必要とせずにさまざまなAIと対話できます。DeepSeek R1 も可能。
 - [SwitchAI](https://github.com/WSTxda/Plugin-VoiceGPT) `TD`- 好みのAIデジタルアシスタントを簡単に選択、起動、管理
@@ -534,6 +540,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Orbot](https://orbot.app/en/) - Torネットワークのクライアントとして動作し、匿名性の高いTorネットワーク上でのWebブラウジングや電子メール送受信、地図ソフトの使用などを実現する。簡単に言うと、ほとんどのAndroidアプリの通信をTor経由にする。上級者向け。
 - [TorServices](https://f-droid.org/ja/packages/org.torproject.torservices/) - Orbotを拡張。
 - [ShizuWall](https://github.com/AhmetCanArslan/ShizuWall) ⭐️- 特定のアプリを通信させないようにする。
+- [Fieldwatch](https://github.com/OffGridPete/Fieldwatch) `TD`- 周囲に存在するWi-FiアクセスポイントやBluetooth LE機器の電波を受信・検出し、デバイスの種類や特徴を確認できる、無料のオープンソースAndroidアプリ。紛失防止タグやカメラ、ドローンなどの無線機器の検出にも対応。ネットワークへの接続やデバイスとのペアリングを行わず、受信のみで周囲の無線環境を調査できる。
 
 
 ## エミュレーター
