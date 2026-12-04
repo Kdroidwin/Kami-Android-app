@@ -166,6 +166,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [MixTagger](https://www.apkmirror.com/apk/hootan-parsa/mix-tagger/) `Proprietary,TD`- 動画や音楽にタグ付けできるアドオン。
 - [Folder Sync](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) `Proprietary,TD`- ファイル同期アプリ。フォルダを定期的にSDカードやクラウドへコピーできる。MiXplorerの自動タスクから似たようなことができるため、必須ではない。
 - [Syncthing-fork](https://github.com/researchxxl/syncthing-android) - オープンソースのファイル同期アプリ。クラウド不要。完全無料・無制限。
+- [DAVx5](https://www.davx5.com/) - カレンダーや連絡先、タスクを同期する
 - [SD Maid SE](https://github.com/d4rken-org/sdmaid-se) `TD`- 不要なデータやゴミファイルを見つけて削除し、キャッシュや残存ファイルを整理するシステムクリーナー。
 - [FilePipe](https://github.com/bikram-agarwal/FilePipe) -ファイルを自動整理
 
@@ -201,6 +202,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Audile](https://github.com/AudileTeam/Audile) - Shazamを利用し流れている音楽を特定
 - [AntennaPod](https://github.com/AntennaPod/AntennaPod) - ポッドキャスト(インターネットラジオ)アプリ。
 - [Radikall](https://github.com/baudmusic/radikall) `TD`-オープンソースのRadiko アプリ 47都道府県すべてのRadiko局対応
+- [Volume Styles](https://play.google.com/store/apps/details?id=com.tombayley.volumepanel&hl=ja&gl=US)⚠️`Proprietary,TD` - 音量調節パネルのデザインを変更。iOS やMIUIなどの見た目も可能。大きさや色を変更したり自作テーマも可能。ただし一部機種はイヤホン接続時のポップアップのときは変更されない。
 
 ## ブラウザ
 
@@ -217,6 +219,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Feeder](https://github.com/spacecowboy/Feeder) ⭐️- RSSリーダー。全文表示が可能。ブロックリスト対応。
 - [Native Alpha](https://github.com/cylonid/NativeAlphaForAndroid)`TD` - WebViewを利用したブラウザ。広告ブロック可能。
 - [Select Text to Search](https://f-droid.org/ja/packages/me.zhanghai.android.textselectionwebsearch/) - Androidのテキスト選択メニューにウェブ検索を追加する。
+- [Link sheet](https://github.com/1fexd/LinkSheet) `TD`- Android12以降　URLから開かれるアプリの優先順位などを定める。ClearURLs や Fastfoward の機能も使える。
 
 ## 5ch
 
@@ -285,6 +288,10 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [OSS DocumentScanner](https://github.com/Akylas/OSS-DocumentScanner) ⭐️`TD` - 写真をスキャンしてデータ化する。
 - [vFlatScan mod](https://forum.mobilism.org/search.php?keywords=vflat&sr=topics&sf=titleonly) ⚠️`Proprietary,TD`-スキャナーアプリ 。
 - [ShutterSoundToggle](https://github.com/soralis0912/ShutterSoundToggle) ️`TD` - 日本などで強制されるカメラのシャッター音を、Shizuku経由でオン・オフするAndroidアプリ。root不要で、Android 13以降に対応。
+
+## OCR
+
+- [WHOCR](https://github.com/Kdroidwin/WHOCR) `TD`- 画像からテキストを抽出（OCR）、アシスタントとして設定することでアプリ上の選択できないテキストもコピー可能 精度とプライバシー重視
 
 
 ## 画像関連
@@ -378,29 +385,39 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Data SIM Tile](https://github.com/Mygod/DataSimTile) `TD`- クイック設定パネルにデータSIMへのアクセスを追加
 - [Essentials](https://github.com/sameerasw/essentials) `TD` ⭐️- 必須ツール。クイック設定のカスタマイズ、アプリロック、ボタンのリマップ、ステータスバーのアイコン表示制御、アプリ凍結、フラッシュライトの強度調整など。
 - [Everlasting Android Tweak](https://github.com/hari161008/Everlasting-Android-Tweak-New-Repo)`TD` - Androidの操作や見た目をまとめてカスタマイズする多機能ツール。振って懐中電灯を点けるジェスチャー、背面ダブルタップ、クイック設定タイル、ロック画面ウィジェット、音量・振動の調整などを備える。Shizukuを使う機能もある。
-- [Canta](https://github.com/samolego/Canta) ⭐️- システムアプリを簡単に削除。どれをアンインストールすべきかがわかる。
+
 - [ShizuTools](https://github.com/legendsayantan/ShizuTools)`TD`⭐️ - システムアプリの削除、アプリのダウングレード、アプリ毎に音量調整、ADBシェルなどの機能が使える凄いアプリである。
-- [NoMoreBackground](https://github.com/adil192/no_more_background) - Androidアプリがバックグラウンドで動くのを制限するためのツール
+
 - [ColorBlendr](https://github.com/Mahmud0808/ColorBlendr?tab=readme-ov-file) - デバイスのMaterialyouの色変更。微調整。
 - [TapTap](https://github.com/KieronQuinn/TapTap)`TD` ⚰️- 背面ダブルタップによるショートカットを追加。
 - [System UI Tuner (Tweaker)](https://github.com/zacharee/Tweaker) `TD`- ステータスバーの調整など。
 - [Amarok](https://github.com/deltazefiro/Amarok-Hider) - アプリを隠すアプリ。
-- [Shelter](https://gitea.angry.im/PeterCxy/Shelter)⭐️ - 「仕事用プロファイル」機能を利用して、アプリをインストールまたは複製できる。隔離されたスペースを提供するオープンソース (FOSS) アプリ。
-- [Insular](https://f-droid.org/packages/com.oasisfeng.island.fdroid/) - 「仕事用プロファイル」機能を利用して、アプリをインストールまたは複製できる。隔離されたスペースを提供するオープンソース (FOSS) アプリ。
-- [Link sheet](https://github.com/1fexd/LinkSheet) `TD`- Android12以降　URLから開かれるアプリの優先順位などを定める。ClearURLs や Fastfoward の機能も使える。
-- [WHOCR](https://github.com/Kdroidwin/WHOCR) `TD`- 画像からテキストを抽出（OCR）、アシスタントとして設定することでアプリ上の選択できないテキストもコピー可能 精度とプライバシー重視
-- [KDE connect](https://kdeconnect.kde.org/download.html) - 複数デバイス間でやり取り。説明すると長くなるので省略。使いこなせればかなり凄いアプリ。
-- [RustDesk](https://github.com/rustdesk/rustdesk) - TeamViewer の代替。セルフホスティング用に設計されたオープンソースのリモートデスクトップアプリ。
-- [droidVNC-NG](https://f-droid.org/ja/packages/net.christianbeier.droidvnc_ng/) - Root権限が不要なVNCサーバー。
+
+
 - [Toolkit Tiles](https://github.com/WSTxda/Toolkit-Tiles) `TD`- クイック設定パネルに新たなタイルを追加
-- [Fake Step Writer](https://github.com/ayshishannidhya/fake-step-writer) `TD`- Health Connectに歩数データを書き込む権限を使って、偽の歩数レコードを作る。ソースコードは公開されている。
-- [Volume Styles](https://play.google.com/store/apps/details?id=com.tombayley.volumepanel&hl=ja&gl=US)⚠️`Proprietary,TD` - 音量調節パネルのデザインを変更。iOS やMIUIなどの見た目も可能。大きさや色を変更したり自作テーマも可能。ただし一部機種はイヤホン接続時のポップアップのときは変更されない。
+
+
 - [NotiFilter](https://github.com/BURG3R5/NotiFilter) - 通知を自動でフィルタリングするツール。通知を自動タップや自動スワイプするツール。有料のBuzzKill の代替。低バッテリー・低メモリ消費。
 
 - [Extinguish](https://github.com/Moderpach/Extinguish) `TD`- 端末で画面がオフの状態でも他のアプリを動かし続けるためのアプリ。
-- [Hail](https://f-droid.org/packages/com.aistra.hail/) - アプリの停止・サスペンドを柔軟に実行できる。バックグラウンドで不要に動き続けるアプリを効率よく制御し、バッテリー消費やリソース使用を抑える。Greenifyなどと似ているがこちらの方が最新OS向けで高機能かつ高性能。
-- [DAVx5](https://www.davx5.com/) - カレンダーや連絡先、タスクを同期する
+
+
 - [phyphox](https://phyphox.org/) - スマホを物理実験用の測定器にできる。
+
+## アプリ凍結&無効化
+- [Canta](https://github.com/samolego/Canta) ⭐️- システムアプリを簡単に削除。どれをアンインストールすべきかがわかる。
+- [Hail](https://f-droid.org/packages/com.aistra.hail/) - アプリの停止・サスペンドを柔軟に実行できる。バックグラウンドで不要に動き続けるアプリを効率よく制御し、バッテリー消費やリソース使用を抑える。Greenifyなどと似ているがこちらの方が最新OS向けで高機能かつ高性能。
+- [NoMoreBackground](https://github.com/adil192/no_more_background) - Androidアプリがバックグラウンドで動くのを制限するためのツール
+
+## 仕事用プロファイル
+
+- [Shelter](https://gitea.angry.im/PeterCxy/Shelter)⭐️ - 「仕事用プロファイル」機能を利用して、アプリをインストールまたは複製できる。隔離されたスペースを提供するオープンソース (FOSS) アプリ。
+- [Insular](https://f-droid.org/packages/com.oasisfeng.island.fdroid/) - 「仕事用プロファイル」機能を利用して、アプリをインストールまたは複製できる。隔離されたスペースを提供するオープンソース (FOSS) アプリ。
+
+## デバイス連携・リモート操作
+- [KDE connect](https://kdeconnect.kde.org/download.html) - 複数デバイス間でやり取り。説明すると長くなるので省略。使いこなせればかなり凄いアプリ。
+- [RustDesk](https://github.com/rustdesk/rustdesk) - TeamViewer の代替。セルフホスティング用に設計されたオープンソースのリモートデスクトップアプリ。
+- [droidVNC-NG](https://f-droid.org/ja/packages/net.christianbeier.droidvnc_ng/) - Root権限が不要なVNCサーバー。
 
 ## ガジェット管理
 
@@ -408,7 +425,6 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [PairFree](https://github.com/Omega-Destroyer/PairFree) `TD` - メーカー純正アプリを必要とせずに、Sony、Bose、JBL、Samsung、Appleなど、さまざまなメーカーのワイヤレスイヤホンやヘッドフォンを一元管理・設定できる、無料のオープンソースアプリ。イコライザーやノイズキャンセリング、タッチ操作などの機能を管理できる。
 
 ## AI
-
 
 - [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) `TD`- インターネット接続を必要とせずにさまざまなAIと対話できます。DeepSeek R1 も可能。
 - [SwitchAI](https://github.com/WSTxda/Plugin-VoiceGPT) `TD`- 好みのAIデジタルアシスタントを簡単に選択、起動、管理
@@ -459,8 +475,9 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 
 ## 健康
-
+- [Stepsy](https://github.com/nvllz/stepsy) - 歩数計
 - [OpenVitals](https://codeberg.org/OpenVitals/mobile-app) `TD` - Health Connectの健康データをまとめて管理できる。歩数、睡眠、心拍、HRV、血圧、血糖、体重、SpO₂、ワークアウト、栄養などに対応。
+- [Fake Step Writer](https://github.com/ayshishannidhya/fake-step-writer) `TD`- Health Connectに歩数データを書き込む権限を使って、偽の歩数レコードを作る。
 
 ## バッテリー
 - [AccuBattery](https://play.google.com/store/apps/details?id=com.digibites.accubattery) `Proprietary,TD`- バッテリーの劣化具合を確認できる。
@@ -499,7 +516,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 ## 交通
 - [SuicaNFC KD](https://github.com/Kdroidwin/suicanfc-kd)  `TD`- suicaやicoca等の残高や乗車降車履歴等の確認。
 - [PKPassDownloader](https://github.com/Kdroidwin/PKPassDownloader) `TD`- JetStarの飛行機搭乗チケットを.pkpass形式で取得しFossWalletなどで取得できるようにする。
-- [Stepsy](https://github.com/nvllz/stepsy) - 歩数計
+
 
 
 ## マップ関連
