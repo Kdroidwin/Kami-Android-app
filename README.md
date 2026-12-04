@@ -213,11 +213,12 @@ Proton系、Bitwarden、Mullvad VPN　など
 ## ブラウザ
 
 - [Titanium](https://github.com/jqssun/android-titanium-browser) ⭐️⭐️`TD`- Vanadiumをベースとしたプライバシーに配慮したChromium系ブラウザ。chrome拡張機能が使える。
-- [Aerium](https://github.com/aerium-browser/aerium-browser-android)  ⭐️`TD`- カスタマイズ性に優れたChromiumフォーク。プライバシーに配慮。chrome拡張機能が使える。
+
 - [IronFox](https://gitlab.com/ironfox-oss/IronFox) ⭐️⭐️`TD`- Firefox のフォークでMullの後継。arkenfox-user.js を使用し、Torブラウザの一部機能が使える。TorBrowserを除くとAndroid最高クラスのプライバシー重視ブラウザ。ほとんどのアドオンが入るが、uBOのみ推奨。
 - [Tor browser](https://www.torproject.org/ja/download/#android) `TD`- オニオンルーティングで通信を多段リレーし、匿名化できるブラウザ。ダークウェブにもアクセス可能。
 - [Iceraven-OLED](https://github.com/GoodyOG/Iceraven-OLED)⭐️`TD` - Firefox の機能強化版 Iceraven の OLED 版。ホーム画面ショートカットが優秀。
-- [Bare Browser](https://github.com/BareBrowser/bare-browser) `TD`- 拡張機能に対応したプライバシー重視のブラウザ バックグラウンド再生&動画ダウンロード対応
+- [Bare Browser](https://github.com/BareBrowser/bare-browser) ⭐️`TD`- 拡張機能に対応したプライバシー重視のブラウザ バックグラウンド再生&動画ダウンロード対応 uBlock Origin標準搭載
+- [Aerium](https://github.com/aerium-browser/aerium-browser-android)  `TD`- カスタマイズ性に優れたChromiumフォーク。プライバシーに配慮。chrome拡張機能が使える。
 - [Brave](https://github.com/brave/brave-browser)  `TD`- 広告ブロック機能がある。BATやAI機能なども備えている。[調整ガイド](https://www.reddit.com/r/MorpheApp/comments/1y5x2sn/expert_patch_guide_how_i_got_brave_true_origin/)
 - [Vivaldi](https://vivaldi.com/android/)  `Proprietary,TD`- カスタマイズ性の高いブラウザ。拡張機能対応。PC版Vivaldiとブックマークなどを同期できる。
 - [WebLibre](https://github.com/FaFre/WebLibre) ⭐️- Firefoxをベースに、コンテナ・Tor・VPN・広告ブロック・ローカル検索などを統合した高機能ブラウザ。
