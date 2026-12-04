@@ -257,7 +257,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Telegami](https://github.com/aoya111/Telegami) `TD` - Telegram およびその派生クライアント向けの LSPosed モジュール。既読・オンライン・入力中・ストーリー閲覧状態の非表示、削除・編集済みメッセージの表示、ダウンロード高速化などの追加機能あり。
 - [LIMEs](https://github.com/2b-zipper/LIMEs) `TD` - LINE の広告削除、タブ削除、アプリ内ブラウザ無効化、既読をつけない機能など。
 - [Knot](https://github.com/2b-zipper/Knot) `TD`⭐️-LINEの広告削除　タブ削除、アプリ内ブラウザ無効　など
-- [SimpleX Chat](https://f-droid.org/en/packages/chat.simplex.app/)- プライバシー重視のメッセージアプリ。
+- [SimpleX Chat](https://f-droid.org/en/packages/chat.simplex.app/)⭐️-  セキュリティ＆プライバシー重視のメッセージアプリ。
 - [OctoDroid](https://f-droid.org/ja/packages/com.gh4a/) - GitHub クライアント。
 
 ## SMS
