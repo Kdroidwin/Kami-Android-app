@@ -631,6 +631,9 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [tvQuickActions](https://play.google.com/store/apps/details?id=dev.vodik7.tvquickactions.free)⚠️⭐️`Proprietary,TD` - TV向けのボタンカスタマイズ
 - [Downloader](https://play.google.com/store/apps/details?id=com.esaba.downloader)⚠️⭐️`Proprietary,TD` - APKファイル等をダウンロードするために使うJavascriptをオフにすれば快適に　ADBを用いたインストールをする方は不要
 - [Arc Launcher](https://github.com/meddouribadis/arclauncher/)⭐️`TD`-ランチャー
+- [Tellyscope](https://github.com/man15h/tellyscope) ⭐️ `TD`-管理・カスタマイズツール（ADB経由でアプリ無効化、APK導入、ファイル転送、広告ブロック、リモコン操作など。Root・PC不要）
+
+この形式ならOK！
 
 ## 有料
 
