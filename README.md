@@ -144,7 +144,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Xtra](https://github.com/crackededed/Xtra) - Twitchクライアント。広告なし、オープンソース。動画をダウンロードできる。
 - [PurpleTV](https://purpletv.notion.site/Official-PurpleTV-Wiki-3d8d931ade15493dbb3dfe0ce0f6a5cc) `Proprietary,TD` - 旧TwitchMOD。公式TwitchのUIと同じ。
 
-## ファイル関連
+## ダウンロード関連
 
 - [1DM](https://play.google.com/store/apps/details?id=idm.internet.download.manager) ⚠️⭐️`Proprietary,TD`- ダウンロードアプリ。YouTubeや有料サブスクを除く多くの動画サイトから動画をダウンロードや画像等ファイル抽出できる。torrentや画像、字幕ファイルなども対応。  
   有料版は広告非表示やテーマ変更が可能。
@@ -159,14 +159,14 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [KensakuDL](https://github.com/hashierholmes/KensakuDL)`TD` - アニメを検索して複数話をまとめてダウンロードし、オフラインで再生できるAndroidアプリ。アプリ内プレーヤーとダウンロードキューを備える。外部サービスから配信元を取得する。
 - [YTDLnis](https://github.com/deniscerri/ytdlnis) - yt-dlp のGUI版。動画ダウンローダー。SealPlusよりダウンロード設定が豊富。SponsorBlock対応。
 - [PikPak](https://mypikpak.com/en-US) `Proprietary,TD`⚠️⚠️- 6GBまで無料のオンラインクラウドストレージ。torrentサイトのマグネットリンクからアップロードなしで6GBまでダウンロード可能。フォルダごとのダウンロード使わなければウェブ版で代用可能。TorBoxを試すことも推奨する。
+
+## ファイル関連
+
 - [Nextcloud](https://apps.nextcloud.com/apps/android_nextcloud_app) - オープンソースのクラウドストレージおよびファイル共有プラットフォーム。自分のサーバーにインストールして使える。NASを使う手もある。
 - [MiXplorer](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-hootanparsa/)⭐️⭐️`Proprietary,TD` - 圧縮解凍、FTP、SMB、HTTPサーバー、nomedia作成、無限タブ、クラウドストレージ、USB OTG対応など、非常に高機能なファイラー。
 - [MiXplorer Beta](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-beta/)⭐️⭐️`Proprietary,TD` - MiXplorer の beta版。
 - [MixArchive](https://www.apkmirror.com/apk/hootan-parsa/mix-archive/)`Proprietary,TD` - MiXplorer でzipファイル等を開くアドオン。
 - [MixTagger](https://www.apkmirror.com/apk/hootan-parsa/mix-tagger/) `Proprietary,TD`- 動画や音楽にタグ付けできるアドオン。
-- [Folder Sync](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) `Proprietary,TD`- ファイル同期アプリ。フォルダを定期的にSDカードやクラウドへコピーできる。MiXplorerの自動タスクから似たようなことができるため、必須ではない。
-- [Syncthing-fork](https://github.com/researchxxl/syncthing-android) - オープンソースのファイル同期アプリ。クラウド不要。完全無料・無制限。
-- [DAVx5](https://www.davx5.com/) - カレンダーや連絡先、タスクを同期する
 - [SD Maid SE](https://github.com/d4rken-org/sdmaid-se) `TD`- 不要なデータやゴミファイルを見つけて削除し、キャッシュや残存ファイルを整理するシステムクリーナー。
 - [FilePipe](https://github.com/bikram-agarwal/FilePipe) -ファイルを自動整理
 
@@ -181,6 +181,12 @@ Proton系、Bitwarden、Mullvad VPN　など
 >
 > **MEGA** — 無料容量を重視する人向け。アカウント復旧キーは、安全に保管してください。
 >
+
+## ファイル同期
+
+- [Folder Sync](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) `Proprietary,TD`- ファイル同期アプリ。フォルダを定期的にSDカードやクラウドへコピーできる。MiXplorerの自動タスクから似たようなことができるため、必須ではない。
+- [Syncthing-fork](https://github.com/researchxxl/syncthing-android) - オープンソースのファイル同期アプリ。クラウド不要。完全無料・無制限。
+- [DAVx5](https://www.davx5.com/) - カレンダーや連絡先、タスクを同期する
 
 ## 音楽
 
