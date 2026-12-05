@@ -542,6 +542,11 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 - [LineageOS関係のアプリ](https://www.apkmirror.com/apk/lineageos/)`TD` - 他にもおすすめ。
 
+## ホームアシスタント
+
+- [Home Assistant Companion (Android)](https://github.com/home-assistant/android) - AndroidからHome Assistantを操作し、通知や端末センサーを連携する公式アプリ（Home Assistantサーバーが必要）
+- [WallMode](https://github.com/rvbcrs/WallMode) `TD`- AndroidタブレットをHome Assistantなどのダッシュボード表示用キオスクにする。
+
 ## セキュリティ
 
 - [KeePassDX](https://www.keepassdx.com/) ⭐️- オープンソースのオフラインパスワードマネージャー。
@@ -637,23 +642,22 @@ Proton系、Bitwarden、Mullvad VPN　など
 この形式ならOK！
 
 ## 有料
-
-- AdGuard
+代替できないものは✨️ それ以外はOSS代替やmod等で解決できる。
+- AdGuard `mod`
 - VPN系✨️
 - SimpleLogin✨️
 - SMSpool✨️
--  1DM+
+- 1DM+ `mod`
 - Poweramp
-- Musicolet
+- Musicolet `mod`
 - Nova lancher prime
-- FolderSyncPro
-- Cryptomator
+- FolderSyncPro `mod`
+- Cryptomator `mod`
 - KWGT Kustom Widget Pro Key
 - KLWP Live Wallpaper Pro Key
-- Tasker
-- BuzzKill
-- MiXplorer Silver
-- UpNote
+- Tasker `mod`
+- BuzzKill `mod`
+- UpNote `mod`
 - オービスガイド
 - ICカードこれひとつ
 
