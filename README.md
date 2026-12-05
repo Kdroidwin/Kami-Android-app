@@ -203,6 +203,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Retro Music](https://f-droid.org/en/packages/code.name.monkey.retromusic/) - 上記以外の候補。
 - [Booming Music](https://github.com/ProjectOrbital/BoomingMusic?tab=readme-ov-file) - 上記以外の候補。
 - [RootlessJamesDSP](https://f-droid.org/ja/packages/me.timschneeberger.rootlessjamesdsp/) - イコライザー。
+- [Quve](https://github.com/nanbeimerco/Quve) - Android向けのシステム全体に適用できるイコライザー。Waveletより高精度でRootlessjamesDSPより安定して動作する。
 - [BoostX](https://github.com/AumGupta/BoostX) `TD`- Androidデバイスの音量をシステム制限以上にブースト。
 - [SongSync](https://github.com/Lambada10/SongSync) `TD`- 同期可能な歌詞ファイルを検索してダウンロードできる。マイナーな曲は非対応。
 - [Audile](https://github.com/AudileTeam/Audile) - Shazamを利用し流れている音楽を特定
