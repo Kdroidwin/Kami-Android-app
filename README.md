@@ -345,6 +345,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Aurora store](https://f-droid.org/ja/packages/com.aurora.store/) ⭐️⭐️- Playストア代替。Googleアカウントなしでも使える。
 - [Obtainium](https://github.com/ImranR98/Obtainium) ⭐️⭐️- アプリをGithubやF-Droidなどから取得して更新。似たアプリにApkupdaterなどがある。
 - [ObtainX](https://github.com/bikram-agarwal/ObtainX)⭐️⭐️- APKMirror更新対応やVirusTotal対応、UI刷新など対応したObtainiumのフォーク
+- [Accrescent](https://accrescent.app/) `TD`⭐️⭐️- セキュリティ重視のオープンソースアプリストア。開発者自身の署名鍵をピン留めし、アプリの改ざんや不正な差し替えを検出できる。
 - [OrionStore](https://github.com/RookieEnough/Orion-Store) `TD`- アプリ探しに使える
 
 
