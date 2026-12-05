@@ -284,10 +284,10 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [tachiyomi J2K](https://github.com/Jays2Kings/tachiyomiJ2K) `TD` - tachiyomi フォーク。動的カテゴリー、漫画情報編集、ライブラリでの並び替え、自動移行、ソースごとのカスタムUAなど。
 - [Yōkai](https://github.com/null2264/yokai)⭐️⭐️`TD`  - TachiyomiJ2K のフォーク。NSFW/SFW ライブラリフィルターやローカルソースのメタデータ編集も可能。
 - [keiyoushi extensions](https://github.com/keiyoushi/extensions) ⭐️`TD` - tachiyomi / Mihon の拡張機能レポジトリ。
-- [ReVooks](https://github.com/Kdroidwin/ReVooks) ⭐️`TD` - 日本語縦書きに対応した高機能な 小説＆漫画　リーダー　小説になろう＆カクヨム＆青空文庫対応
+- [ReVooks](https://github.com/Kdroidwin/ReVooks) ⭐️`TD` - 日本語縦書きに対応した高機能な 小説＆漫画リーダー(epub,zip,rar,cbz,pdf,txt,画像等対応)　小説になろう＆カクヨム＆青空文庫対応。Lanczos3対応
 - [Pupil](https://github.com/tom5079/Pupil) `TD` - hitomi ビューアー。
 - [Novelty](https://github.com/L4Ph/Novelty) `Proprietary,TD`-小説家になろう・カクヨムに対応したビューアー デザインや機能も良い。
-- [Perfect Viewer](https://play.google.com/store/apps/details?id=com.rookiestudio.perfectviewer) `Proprietary,TD`- 最もおすすめする自炊ビューアー。PDF、Zip、RAR対応。フィルターは Lanczos3 推奨。PDFプラグインやファイルソースプラグインも併用推奨。
+- [Perfect Viewer](https://play.google.com/store/apps/details?id=com.rookiestudio.perfectviewer) `Proprietary,TD`- ビューアー。PDF、Zip、RAR対応。フィルターは Lanczos3 推奨。PDFプラグインやファイルソースプラグインも併用推奨。
 - [ComittoNxX修正版](https://github.com/comittonxxa2/ComittoNxX) `TD` - Comitto の後継。自炊ビューワー。
 - [Kotatsu-Redo](https://github.com/Kotatsu-Redo/Kotatsu-Redo) `TD` - 漫画アプリ
 
