@@ -547,6 +547,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 - [Home Assistant Companion (Android)](https://github.com/home-assistant/android) - AndroidからHome Assistantを操作し、通知や端末センサーを連携する公式アプリ（Home Assistantサーバーが必要）
 - [WallMode](https://github.com/rvbcrs/WallMode) `TD`- AndroidタブレットをHome Assistantなどのダッシュボード表示用キオスクにする。
+- [Homedroid](https://github.com/sudiptacmd/homedroid) `TD` - 使わなくなったAndroid端末を、root化せずに自宅サーバーとして活用するアプリ。WebダッシュボードからSSH、Webサイト公開、Jellyfin、Immich、Home Assistantなどを管理できる（Android端末をサーバーとして使うため、常時稼働させる端末が必要）。
 
 ## セキュリティ
 
