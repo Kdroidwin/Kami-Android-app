@@ -40,7 +40,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - Obtainiumやそのフォークを使う際もプライバシーやマルウェアリスク（セキュリティのことは考えない）のことを考えるとF-Droidをソースにするべきことを覚えておいてください。[参照](https://x.com/Kdroidwin1/status/2037463883263479944?s=20)
 - IzzyOnDroidではマルウェアアプリが一時的に配布されていたケースがあるので注意してください。
 - 公式ストアやGitHubでも検証されていないアプリには注意してください。
-- GooglePlayストアではなくAuroraStoreを使ってトラッカーや権限などを確認してください。Exodus Privacyを利用したトラッカーの確認ができます。
+- GooglePlayストアではなくAuroraStoreを使ってトラッカーや権限などを確認してください。Exodus Privacyを利用したトラッカーの確認ができます。ただし、Aurora Storeが取得したAPKの署名者が正規の開発者であることや確実にGooglePlayからAPKを取得していることまで保証するわけではありません。
 - Shizukuを使えばADB/ワイヤレスデバッグでシステムAPIを使えるようにできObtainiumやAuroraStoreからのインストールは半自動になります。
 - [AppVerifier](https://github.com/soupslurpr/AppVerifier)を使えばAPKの署名（サイン）をチェックして、改ざんされてないか確認することができる。
 
