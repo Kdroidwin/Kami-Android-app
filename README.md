@@ -154,7 +154,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 > LibreTorrent関連のアプリを利用するときは、VPNを使いましょう。開示請求のリスクがあります。
 - [qBittorrent-Manager](https://github.com/Yash-Garg/qBittorrent-Manager) - qBittorrent(PCソフト)向けのリモートサーバー管理アプリ。導入難易度はそこそこ高い。
 - [Unchained](https://github.com/LivingWithHippos/unchained-android) - Real Debrid と連携し、ホスティングサービスなどからダウンロード。
-- [Nyanpasu](https://apkpure.net/nyanpasu/com.zhenxiang.nyaa)`Proprietary,TD` ⚰️- nyaa のアプリ。トラッカー機能あり　開発終了している。
+- [Nyanpasu-next](https://github.com/Kdroidwin/Nyanpasu-next)`TD` - nyaa のアプリ。トラッカー機能あり。Android13以上対応、機能追加したNyanpasuのフォーク
 - [Torrent Search ](https://github.com/prajwalch/TorrentSearch) - 複数のトラッカーサイトからトレントを検索
 - [KensakuDL](https://github.com/hashierholmes/KensakuDL)`TD` - アニメを検索して複数話をまとめてダウンロードし、オフラインで再生できるAndroidアプリ。アプリ内プレーヤーとダウンロードキューを備える。外部サービスから配信元を取得する。
 - [YTDLnis](https://github.com/deniscerri/ytdlnis) - yt-dlp のGUI版。動画ダウンローダー。SealPlusよりダウンロード設定が豊富。SponsorBlock対応。
