@@ -387,6 +387,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Smartspacer](https://github.com/KieronQuinn/Smartspacer)`TD` - ウィジェット拡張アプリ。Pixel の At a Glance を root なしで拡張できる。
 - [DroidOS](https://github.com/Katsuyamaki/DroidOS) `TD`- スマホをPCのような操作に変える Samsung DeX の代替。既存のAndroid上に、独自のウィンドウ管理レイヤーを被せる。
 - [YoukiDEX](https://github.com/mrYouki/YoukiDex-Android-Desktop) `TD`- スマホをPCのような操作に変える Samsung DeX の代替
+- [Taskbar](https://github.com/farmerbb/Taskbar) `TD`  - AndroidにWindows風のタスクバー・スタートメニュー・最近使ったアプリ一覧を追加し、アプリの起動や切り替えをPCライクにできるランチャー。フローティングウィンドウでの複数アプリ同時利用、Android 10以降では外部ディスプレイを接続したデスクトップモードにも対応。。
 
 
 ## システム
