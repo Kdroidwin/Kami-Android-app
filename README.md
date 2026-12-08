@@ -611,15 +611,15 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Logcat Reader](https://github.com/logcat-reader/logcat-reader)  - Androidのシステムログを閲覧・検索・保存できる軽量アプリ。
 
 
-## エミュレーター
+## エミュレーター・互換レイヤー
 - [Tessera](https://github.com/daryan044/tessera-linux) `TD`⭐️⭐️- Android端末上でDebian Linuxを動かし、LinuxのGUIアプリをAndroidアプリのように個別ウィンドウで使えるアプリ。DebianやFlathubからアプリを入れられ、端末のテーマに合わせた表示にも対応。rootなしの利用も可能。
 - [UserLAnd](https://f-droid.org/ja/packages/tech.ula/) - Android上でUbuntu、Debian、Kaliなどの各種Linuxを動かせるアプリ。
 - [Blackbox64](https://github.com/FBlackBox/BlackBox/releases) ⚠️`TD`- Android仮想環境。rootなしでxposed使用可能。
 - [VPhoneOS](https://vphoneos.com/mobile/index/) ⚠️`Proprietary,TD`- Android上で別のAndroidを動かせるAndroidエミュレーター。要rootアプリを使える。要求スペックは高い。32bitアプリも動かせる。
 - [AEmulator](https://github.com/uxazu/AEmulator) `TD`- Android エミュレーター 
 - [Termux（F-Droid ver）](https://f-droid.org/packages/com.termux/) - Linuxを動かせる。SSH接続が可能。Wine（Linux向けWindowsエミュレーター）も使える。revancifyやyt-dlpなども使える。
-- [Winlator](https://github.com/brunodev85/Winlator) `TD`⭐️- AndroidでWindowsソフトウェアを動かす最も簡単な方法（Wine + Box64/Box86系技術の利用）。
-
+- [Winlator](https://github.com/brunodev85/Winlator) `TD`⭐️- AndroidでWindowsソフトウェアを動かす（Wine + Box64/Box86系技術の利用）。
+- [OGPlay](https://github.com/poping520/OGPlay) ⭐️⭐️ `TD`-Android・Windows・macOS向けのAndroid旧作ゲーム実行環境（2010〜2016年頃のAndroidゲームを、Androidエミュレーターや仮想マシンを使わずに実行。※開発初期段階で対応ゲームは限定的。
 
 ## ゲームエミュレーター
 - [RetroArch](https://www.retroarch.com/index.php?page=platforms) ⭐️- ファミコン、GB、GBC、GBA、DS、3DS、N64、Wii、GC、PSP、PS2などに対応したゲームが遊べる。オープンソース。ちなみに mGBA プラグインはおすすめ。
@@ -677,7 +677,6 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Arc Launcher](https://github.com/meddouribadis/arclauncher/)⭐️`TD`-ランチャー
 - [Tellyscope](https://github.com/man15h/tellyscope) ⭐️ `TD`-管理・カスタマイズツール（ADB経由でアプリ無効化、APK導入、ファイル転送、広告ブロック、リモコン操作など。Root・PC不要）
 
-この形式ならOK！
 
 ## 有料
 代替できないものは✨️ それ以外はOSS代替やmod等で解決できる。
