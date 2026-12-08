@@ -551,6 +551,13 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [WallMode](https://github.com/rvbcrs/WallMode) `TD`- AndroidタブレットをHome Assistantなどのダッシュボード表示用キオスクにする。
 - [Homedroid](https://github.com/sudiptacmd/homedroid) `TD` - 使わなくなったAndroid端末を、root化せずに自宅サーバーとして活用するアプリ。WebダッシュボードからSSH、Webサイト公開、Jellyfin、Immich、Home Assistantなどを管理できる（Android端末をサーバーとして使うため、常時稼働させる端末が必要）。
 
+## 防災
+
+- [MeteoQuake](https://github.com/skotm/MeteoQuake) `TD` - 地震・津波・気象情報を一括表示できる防災ウェブアプリ。リアルタイム震度、緊急地震速報、強震モニタ、雨雲レーダー、台風情報などに対応。PWA対応でスマホアプリのように利用可能。
+
+- [特務機関NERV防災](https://nerv.app/)  `Proprietary,TD` - 地震・津波・噴火・気象警報・河川水位など、幅広い防災情報を迅速に通知する高機能防災アプリ。現在地や登録地点に応じた通知、緊急地震速報のリアルタイム更新、雨雲レーダー、災害時の支援情報共有に対応。位置情報は端末内で区域コードに変換してから送信するプライバシー重視の設計。
+
+
 ## セキュリティ
 
 - [KeePassDX](https://www.keepassdx.com/) ⭐️- オープンソースのオフラインパスワードマネージャー。
