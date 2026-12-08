@@ -187,6 +187,8 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Folder Sync](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) `Proprietary,TD`- ファイル同期アプリ。フォルダを定期的にSDカードやクラウドへコピーできる。MiXplorerの自動タスクから似たようなことができるため、必須ではない。
 - [Syncthing-fork](https://github.com/researchxxl/syncthing-android) - オープンソースのファイル同期アプリ。クラウド不要。完全無料・無制限。
 - [DAVx5](https://www.davx5.com/) - カレンダーや連絡先、タスクを同期する
+- [LocalSend](https://github.com/localsend/localsend) - Android・iOS・Windows・macOS・Linux間でファイルやテキストを直接送受信できるクロスプラットフォームのファイル共有アプリ。Wi-Fiなどのローカルネットワークを利用し、外部サーバーやインターネット接続なしでデータ転送が可能。
+
 
 ## バックアップ
 
@@ -267,7 +269,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [LIMEs](https://github.com/2b-zipper/LIMEs) `TD` - LINE の広告削除、タブ削除、アプリ内ブラウザ無効化、既読をつけない機能など。
 - [Knot](https://github.com/2b-zipper/Knot) `TD`⭐️-LINEの広告削除　タブ削除、アプリ内ブラウザ無効　など
 - [SimpleX Chat](https://f-droid.org/en/packages/chat.simplex.app/)⭐️-  セキュリティ＆プライバシー重視のメッセージアプリ。
-- [OctoDroid](https://f-droid.org/ja/packages/com.gh4a/) - GitHub クライアント。
+
 
 ## SMS
 - [QUIK SMS](https://github.com/octoshrimpy/quik) - SMSアプリ。QKSMS のフォーク。
@@ -599,6 +601,14 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [TorServices](https://f-droid.org/ja/packages/org.torproject.torservices/) - Orbotを拡張。
 - [ShizuWall](https://github.com/AhmetCanArslan/ShizuWall) - 特定のアプリを通信させないようにする。現在はShizuku-nextで代用可能
 - [Fieldwatch](https://github.com/OffGridPete/Fieldwatch) `TD`- 周囲に存在するWi-FiアクセスポイントやBluetooth LE機器の電波を受信・検出し、デバイスの種類や特徴を確認できる、無料のオープンソースAndroidアプリ。紛失防止タグやカメラ、ドローンなどの無線機器の検出にも対応。ネットワークへの接続やデバイスとのペアリングを行わず、受信のみで周囲の無線環境を調査できる。
+
+
+## 開発者向けツール
+- [OctoDroid](https://f-droid.org/ja/packages/com.gh4a/) - GitHub クライアント。
+- [Acode](https://github.com/deadlyjack/Acode) - 高機能コードエディタ。HTML、CSS、JavaScriptなど多数の言語に対応。プラグイン、コード補完、Webプレビューなども搭載。
+- [Squircle CE](https://github.com/massivemadness/Squircle-CE)  - 多数のプログラミング言語に対応したコードエディタ。FTP/SFTP、Git連携、ファイル管理機能も備える。
+- [LogFox](https://github.com/F0x1d/LogFox)  - AndroidのLogcat閲覧・記録ツール。Shizuku、Root、ADBに対応。クラッシュやANRの監視も可能。
+- [Logcat Reader](https://github.com/logcat-reader/logcat-reader)  - Androidのシステムログを閲覧・検索・保存できる軽量アプリ。
 
 
 ## エミュレーター
