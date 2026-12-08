@@ -139,7 +139,7 @@ Proton系、Bitwarden、Mullvad VPN　など
   - [日本のみ](https://iptv-org.github.io/iptv/countries/jp.m3u)
 - [VLC media player](https://nightlies.videolan.org/) - オープンソース。ほとんどの動画拡張子に対応している。画面に合わせてフィットできる。GooglePlay版は更新が遅いので非推奨。
 - [mpvKt](https://github.com/abdallahmehiz/mpvKt) ⚰️ - mpv-android をベースにし、Jetpack Compose で構築された Android 用メディアプレーヤー。VLCよりカスタマイズ豊富。
-- [mpvExtended](https://github.com/marlboro-advance/mpvEx) `TD`- mpv-android をベースにした多機能メディアプレーヤー。ファイル管理もできる。
+- [mpvRx](https://github.com/Riteshp2001/mpvRx) `TD`- mpv-android をベースにした多機能メディアプレーヤー。ファイル管理もできる。
 - [Nextplayer](https://github.com/anilbeesetti/nextplayer) - シンプルなメディアプレーヤー。UIがかなり良い。
 - [Xtra](https://github.com/crackededed/Xtra) - Twitchクライアント。広告なし、オープンソース。動画をダウンロードできる。
 - [PurpleTV](https://purpletv.notion.site/Official-PurpleTV-Wiki-3d8d931ade15493dbb3dfe0ce0f6a5cc) `Proprietary,TD` - 旧TwitchMOD。公式TwitchのUIと同じ。
