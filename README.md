@@ -534,6 +534,10 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [AnkiDroid](https://github.com/ankidroid/Anki-Android) - 暗記アプリ。ネット上から単語をダウンロードして覚えられる。英語学習などに使える。
 - [QuickDic](https://f-droid.org/packages/de.reimardoeffinger.quickdic/) - オフライン翻訳辞書 
 
+## デジタルウェルビーイング
+
+- [DetoxDroid](https://github.com/flxapps/DetoxDroid) - Androidの使いすぎや依存を防ぐためのデジタルデトックスアプリ。指定したアプリを自動的にモノクロ化・暗転・ぼかし表示し、通知制限、アプリブロック、スクロール依存対策などに対応。常時有効にして、スマホを意識的に使う環境を作れるのが特徴。Shizukuよる追加権限付与にも対応。
+- [Nudge](https://github.com/nitulshah/nudge) `TD` - スマホのスクロール依存や無意識なアプリ使用を抑えるプライバシー重視のデジタルウェルビーイングアプリ。Androidのユーザー補助サービスを利用してアプリを横断的にスクロール回数を計測し、リアルタイム表示、日々の利用状況のスコア化、スクロールしすぎた際の通知や休憩促進に対応。データは端末内で処理される。
 
 ## 交通
 - [SuicaNFC KD](https://github.com/Kdroidwin/suicanfc-kd)  `TD`- suicaやicoca等の残高や乗車降車履歴等の確認。
