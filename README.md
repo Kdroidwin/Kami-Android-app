@@ -188,6 +188,13 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Syncthing-fork](https://github.com/researchxxl/syncthing-android) - オープンソースのファイル同期アプリ。クラウド不要。完全無料・無制限。
 - [DAVx5](https://www.davx5.com/) - カレンダーや連絡先、タスクを同期する
 
+## バックアップ
+
+- [Neo Backup](https://github.com/NeoApplications/Neo-Backup) - Androidのアプリ本体（APK）とアプリデータを丸ごとバックアップ・復元できる高機能バックアップアプリ。複数アプリの一括バックアップ、復元、定期自動バックアップ、バックアップ対象の個別選択に対応。AES-256による暗号化機能も搭載。root権限必須。OAndBackupの後継フォーク。
+
+- [Restoid](https://github.com/hddq/restoid) - Androidのアプリデータや写真・ドキュメントなどを安全にバックアップできる、resticエンジン搭載の高機能バックアップアプリ。重複排除による容量節約、暗号化、差分バックアップ、定期自動バックアップ、部分復元に対応。SFTP・REST Server・Amazon S3互換ストレージ・ローカルストレージなどに保存可能。rootなしでも通常ファイルのバックアップが可能だが、アプリのプライベートデータのバックアップにはroot権限が必要。
+
+- 
 ## 音楽
 
 
@@ -434,6 +441,8 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 - [Gadgetbridge](https://gadgetbridge.org/) - ベンダーアプリ(Sony Sound Connectなど)を必要とせずに、スマートウォッチ、ヘッドフォン、イヤホンなどのさまざまなガジェットをペアリングして管理できる、無料のオープンソースアプリ。
 - [PairFree](https://github.com/Omega-Destroyer/PairFree) `TD` - メーカー純正アプリを必要とせずに、Sony、Bose、JBL、Samsung、Appleなど、さまざまなメーカーのワイヤレスイヤホンやヘッドフォンを一元管理・設定できる、無料のオープンソースアプリ。イコライザーやノイズキャンセリング、タッチ操作などの機能を管理できる。
+- [CUPS Printing](https://github.com/BenoitDuffez/AndroidCupsPrint)  - AndroidからCUPS対応プリンターやネットワークプリンターへ直接印刷できるオープンソースの印刷サービスアプリ。Android標準のPrint Serviceとして動作し、mDNSによるプリンター自動検出、手動でのプリンター追加、SSL通信、HTTP Basic認証に対応。特定メーカーの専用アプリに依存せず、さまざまなアプリから印刷可能。
+- [USB Device Info](https://github.com/alt236/USB-Device-Info---Android) `TD` - Androidに接続されたUSB機器の詳細情報を確認できるハードウェア解析アプリ。USBホストモードに対応し、デバイスクラス、USBパス、Vendor ID（VID）、Product ID（PID）、インターフェース、エンドポイントなどを表示。Android標準USB APIに加え、Linuxの`/sys/bus/usb/devices/`を解析する方式にも対応。
 
 ## AI
 
@@ -505,7 +514,9 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [CallShield](https://github.com/SysAdminDoc/CallShield) `TD` - 迷惑電話・SMSを検出、ブロック。機械学習（端末内ML）や30以上の検出レイヤー、5万件以上の電話番号データベースを活用。番号の手動ブロック、ホワイトリスト、非通知・番号範囲などの細かなブロックルールにも対応。
 - [Fossify Phone](https://github.com/FossifyOrg/Phone) - プライバシー重視でシンプルな電話アプリ
 
+## 連絡先
 
+- [Fossify Contacts](https://github.com/FossifyOrg/Contacts)   - Google連絡先に依存せず、端末内の連絡先を管理できるプライバシー重視のオープンソース連絡帳アプリ。連絡先の検索・編集・グループ分け・お気に入り・vCard形式でのインポート／エクスポートに対応。広告・トラッキングなし、インターネット権限も要求せず、データはAndroidの連絡先データベースで管理。
 
 ## ポイント/ウォレット
 - [Googleアンケートモニター](https://play.google.com/store/apps/details?id=com.google.android.apps.paidtasks) ⚠️⚠️`Proprietary,TD`- プライバシーを半分売ってアンケートに答えてポイントゲットできる。他のアンケートサイトに比べると面倒くさくない。
@@ -554,8 +565,10 @@ Proton系、Bitwarden、Mullvad VPN　など
 ## 防災
 
 - [MeteoQuake](https://github.com/skotm/MeteoQuake) `TD` - 地震・津波・気象情報を一括表示できる防災ウェブアプリ。リアルタイム震度、緊急地震速報、強震モニタ、雨雲レーダー、台風情報などに対応。PWA対応でスマホアプリのように利用可能。
+- EQMonitorなどもあるがこMIT Licenseでアプリ本体のソースコードは公開されているものの、バックエンドはPrivate Repositoryで非公開。サーバー側の処理やデータの取り扱いを第三者が十分に監査できず、位置情報を扱うアプリとして透明性に疑問が残る。バックエンドのOSS化予定もなく、プライバシーを重視するユーザーにはおすすめしにくい。
 
 - [特務機関NERV防災](https://nerv.app/)  `Proprietary,TD` - 地震・津波・噴火・気象警報・河川水位など、幅広い防災情報を迅速に通知する高機能防災アプリ。現在地や登録地点に応じた通知、緊急地震速報のリアルタイム更新、雨雲レーダー、災害時の支援情報共有に対応。位置情報は端末内で区域コードに変換してから送信するプライバシー重視の設計。
+
 
 
 ## セキュリティ
