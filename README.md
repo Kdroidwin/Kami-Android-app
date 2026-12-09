@@ -698,6 +698,25 @@ Proton系、Bitwarden、Mullvad VPN　など
 - オービスガイド
 - ICカードこれひとつ
 
+## 端末依存
+
+- [LyricBridge](https://github.com/ShadowBonn21/lyricbridge)  `ColorOS` `TD`-ロック画面歌詞表示ツール（Root不要でColorOSのロック画面歌詞機能を利用し、あらゆる音楽プレイヤーの再生情報を取得してLRCLIBから歌詞を検索・同期表示）
+
+
+
+- [HyperCeiler](https://github.com/ReChronoRain/HyperCeiler) `XiaomiHyperOS` `TD`-システムカスタマイズツール（ステータスバー、通知、コントロールセンター、ロック画面、ランチャーなどを細かく変更。Root・LSPosed必須）
+
+
+- [HyperUnlocked](https://github.com/ukriu/HyperUnlocked) `XiaomiHyperOS` `TD`-隠し機能解放モジュール（追加ロック画面エフェクト、壁紙、バッテリープロファイル、リフレッシュレート設定など。Root必須）
+
+
+
+- [Prism](https://github.com/hongducdev/prism) `Galaxy` `TD`-One UIカスタマイズツール（クイックパネル、システムUI、ロック画面歌詞、各種システム機能をカスタマイズ）
+
+
+
+- [OneOS](https://github.com/fahadalijaved/OneOS) `Galaxy` `TD`-Android仮想環境切り替えツール（Galaxy端末上でOne UIとは別のAndroid環境を起動・切り替え。Root必須）
+
 
 ## 非推奨
 - Videoder ⚠️`Proprietary,TD`
