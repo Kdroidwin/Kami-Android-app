@@ -418,6 +418,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 
 - [NotiFilter](https://github.com/BURG3R5/NotiFilter) - 通知を自動でフィルタリングするツール。通知を自動タップや自動スワイプするツール。有料のBuzzKill の代替。低バッテリー・低メモリ消費。
+- [Widgets Anywhere](https://github.com/zacharee/LockscreenWidgets) `TD`- ホーム画面用ウィジェットをロック画面上に配置する。
 
 - [Extinguish](https://github.com/Moderpach/Extinguish) `TD`- 端末で画面がオフの状態でも他のアプリを動かし続けるためのアプリ。
 
