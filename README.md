@@ -203,6 +203,8 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [SimpMusic](https://github.com/maxrave-dev/SimpMusic) ⭐️- YouTube Music の非公式クライアント。広告なし、バックグラウンド再生、ダウンロード可。SponsorBlock、ReturnYouTubeDislike などあり。フォークの[SimpleMusic](https://github.com/Loukious/SimpleMusic)もおすすめ
 - [ArchiveTune](https://github.com/rukamori/ArchiveTune) `TD`- YouTube Musicの非公式クライアント。見た目や細かい設定、ローカル音源も重視している。
 - [BitChord](https://github.com/kushagrasinghx/BitChord)⭐️`TD`- YouTube Musicの非公式クライアント　AppleMusicのデザインにインスピレーションを得ている。
+- [Spotui](https://github.com/Spotui/Spotui) `TD` -SpotifyデザインのYouTube Music,TIDAL,Deezer非公式クライアント・Spotifyアカウントと連携し、プレイリスト管理、同期歌詞、楽曲レコメンド、自動再生、再生履歴、お気に入り管理に対応。
+
 - [Metrolist](https://github.com/MetrolistGroup/Metrolist) `TD`- YouTube Musicの非公式クライアント　
 - [echo](https://kdroidwin.hatenablog.com/entry/2025/07/30/145603) `TD`- YouTube Music などに対応した音楽プレイヤー。
 - [MusicBeatSP](https://github.com/Kdroidwin/MusicBeatSP) ⭐️⭐️`TD`- AppleMusicやMusicoletにインスピレーションを得たローカル音楽に焦点をあてたBitChordやMusicBeatのフォーク シンプルかつカスタマイズ性も高い。ReplayGain、パラメトリックイコライザーや複数キューやタグ管理に対応。AI歌詞作成やAIムード解析、ネイティブDSEE HXなども対応。 YouTube,radiko,音泉,Navidrome、CD取り込み対応。歌詞ソースや1文字ごとの同期歌詞を自動歌詞取得も可能
