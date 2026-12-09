@@ -621,6 +621,8 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Termux（F-Droid ver）](https://f-droid.org/packages/com.termux/) - Linuxを動かせる。SSH接続が可能。Wine（Linux向けWindowsエミュレーター）も使える。revancifyやyt-dlpなども使える。
 - [Winlator](https://github.com/brunodev85/Winlator) `TD`⭐️- AndroidでWindowsソフトウェアを動かす（Wine + Box64/Box86系技術の利用）。
 - [OGPlay](https://github.com/poping520/OGPlay) ⭐️⭐️ `TD`-Android・Windows・macOS向けのAndroid旧作ゲーム実行環境（2010〜2016年頃のAndroidゲームを、Androidエミュレーターや仮想マシンを使わずに実行。※開発初期段階で対応ゲームは限定的。
+- [LightTouch](https://github.com/blake-lucas/LightTouch) `TD` - Android上でiPhone OS 1〜iOS 7を仮想実行。iPhone・iPod touch・iPadの旧端末を再現し、IPAアプリ・ゲームのインストール、Legacy Store、インターネット接続、タッチ操作に対応。
+
 
 ## ゲームエミュレーター
 - [RetroArch](https://www.retroarch.com/index.php?page=platforms) ⭐️- ファミコン、GB、GBC、GBA、DS、3DS、N64、Wii、GC、PSP、PS2などに対応したゲームが遊べる。オープンソース。ちなみに mGBA プラグインはおすすめ。
