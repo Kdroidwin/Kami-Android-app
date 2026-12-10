@@ -624,6 +624,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Winlator](https://github.com/brunodev85/Winlator) `TD`⭐️- AndroidでWindowsソフトウェアを動かす（Wine + Box64/Box86系技術の利用）。
 - [OGPlay](https://github.com/poping520/OGPlay) ⭐️⭐️ `TD`-Android・Windows・macOS向けのAndroid旧作ゲーム実行環境（2010〜2016年頃のAndroidゲームを、Androidエミュレーターや仮想マシンを使わずに実行。※開発初期段階で対応ゲームは限定的。
 - [LightTouch](https://github.com/blake-lucas/LightTouch) `TD` - Android上でiPhone OS 1〜iOS 7を仮想実行。iPhone・iPod touch・iPadの旧端末を再現し、IPAアプリ・ゲームのインストール、Legacy Store、インターネット接続、タッチ操作に対応。
+- [iDroid](https://github.com/tiann/iDroid) `TD` - iOSのユーザー空間をネイティブ実行するプロジェクト。iOSのlaunchd・各種システムデーモン・SpringBoardを起動し、iPhoneのホーム画面まで再現。root権限やCPUエミュレーションを必要とせず、Androidアプリとして動作。IPAアプリのインストール、タッチ操作、音声出力、対応GPUでのハードウェアレンダリングに対応（暗号化されていないアプリのみ実行可能）。開発途上。
 
 
 ## ゲームエミュレーター
