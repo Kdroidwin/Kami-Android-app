@@ -571,6 +571,10 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [WallMode](https://github.com/rvbcrs/WallMode) `TD`- AndroidタブレットをHome Assistantなどのダッシュボード表示用キオスクにする。
 - [Homedroid](https://github.com/sudiptacmd/homedroid) `TD` - 使わなくなったAndroid端末を、root化せずに自宅サーバーとして活用するアプリ。WebダッシュボードからSSH、Webサイト公開、Jellyfin、Immich、Home Assistantなどを管理できる（Android端末をサーバーとして使うため、常時稼働させる端末が必要）。
 
+## 車
+
+- [Gearslip](https://github.com/twinksoftware/Gearslip) `TD` - Android Autoの代替として、スマートフォンの地図、音楽、通話、メッセージなどを車載ディスプレイに表示・操作できる。USBまたはワイヤレスで車と接続でき、音声操作、音楽プレイヤー、Webブラウザ、天気・カレンダー表示なども備える。GoogleのAndroid Autoアプリを介さずに動作する。Android Autoの制約から離れて、別の車載インターフェースを使える。
+
 ## 防災
 
 - [MeteoQuake](https://github.com/skotm/MeteoQuake) `TD` - 地震・津波・気象情報を一括表示できる防災ウェブアプリ。リアルタイム震度、緊急地震速報、強震モニタ、雨雲レーダー、台風情報などに対応。PWA対応でスマホアプリのように利用可能。
