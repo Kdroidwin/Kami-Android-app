@@ -563,8 +563,8 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Traccar Client](https://github.com/traccar/traccar-client) `TD`- GPS 位置情報をリアルタイムで追跡・管理。
 - [FMD](https://gitlab.com/fmd-foss/fmd-android) - Googleサービスに依存しない、オープンソース版のAndroid端末紛失対策アプリ
 - [Headunit Revived](https://github.com/andreknieriem/headunit-revived) `TD`- AndroidタブレットをAndroid Auto(車載ディスプレイ)として使う
-- [FakeTraveler](https://f-droid.org/packages/cl.coders.faketraveler/) - 位置情報を偽装 
--[GPSLogger](https://gpslogger.app/)- GPSロガー
+- [FakeTraveler](https://f-droid.org/packages/cl.coders.faketraveler/) - 位置情報を偽装
+- [GPSLogger](https://gpslogger.app/)- GPSロガー
 - [LineageOS関係のアプリ](https://www.apkmirror.com/apk/lineageos/)`TD` - 他にもおすすめ。
 
 ## ホームアシスタント
