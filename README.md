@@ -479,6 +479,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 > [!NOTE]
 > LLMを使うのも一つの手
+> フロンティアモデルをハーネスつきで使う前提であって、無料で使うことは想定してません。
 
 ## 時計
 - [Clock](https://github.com/BlackyHawky/Clock) - AOSPベースの時計アプリ。
