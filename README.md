@@ -123,7 +123,6 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [NewTube](https://github.com/aleixrodriala/newtube) `TD`- SmartTubeをベースにした非公式のAndroid向けYouTubeクライアント。UIが公式YouTubeアプリとよく似ている。スマホ・タブレット向けの操作画面に、バックグラウンド再生、ミニプレーヤー、ピクチャーインピクチャー、動画のオフライン保存などを追加。
 - [PipePipe](https://github.com/InfinityLoop1308/PipePipe)⭐️⭐️ - NewPipe のフォーク。アカウントなしでYouTubeやニコニコ、Bilibiliなどが見れる。SponsorBlock機能あり。
 - [nicoid Re](https://github.com/chikuwadon/nicoid-re-patches) `TD` -  現在のニコニコ動画の仕様に対応させたnicoid動画プレイヤー
-- [MISSPipe](https://codeberg.org/Kdroidwin/MISSPipe)⭐️ `TD`- MISSAVやPornhub、KiSSJAV ,85poなどを自由に閲覧できる
 - [Tubular Revived](https://github.com/feuerswut/Tubular-Revived) - NewPipe フォーク。SponsorBlock と RYD 対応。
 - [StanDroid](https://github.com/kusamaru/StanDroid)`TD` - たちみどろいどのフォーク。ニコニコ動画を快適に見れるアプリ。広告ブロック機能、バックグラウンド再生。
 - [Stremio](https://github.com/stremio-native/stremio-android) `TD`- メディアプレーヤー。アドオン経由でストリーミング再生ができる。アドオン追加推奨。Stremioのコア/Addonエコシステムを利用してUIと再生部分を作り直した非公式OSSクライアント
@@ -303,6 +302,14 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Perfect Viewer](https://play.google.com/store/apps/details?id=com.rookiestudio.perfectviewer) `Proprietary,TD`- ビューアー。PDF、Zip、RAR対応。フィルターは Lanczos3 推奨。PDFプラグインやファイルソースプラグインも併用推奨。
 - [ComittoNxX修正版](https://github.com/comittonxxa2/ComittoNxX) `TD` - Comitto の後継。自炊ビューワー。
 - [Kotatsu-Redo](https://github.com/Kotatsu-Redo/Kotatsu-Redo) `TD` - 漫画アプリ
+
+
+## R18
+
+- [MISSPipe](https://codeberg.org/Kdroidwin/MISSPipe)⭐️ `TD`- MISSAVやPornhub、KiSSJAV ,85poなどを自由に閲覧できる
+- [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)⭐️ `TD`- 同人誌・成人アニメ・JAV・写真集・動画・音声・小説・ゲームなどを複数サイト横断で検索・閲覧できる成人向けコンテンツ集約アプリ。お気に入り管理、更新チェック、ランキング対応
+
+
 
 ## カメラ関連
 
