@@ -475,7 +475,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 ## 電卓
 - [Opencalc](https://f-droid.org/ja/packages/com.darkempire78.opencalculator/) - シンプルな電卓。あのアプリのようにFacebookいいねボタンがないので良い。
-- [Photo math](https://play.google.com/store/apps/details?id=com.microblink.photomath) ⚠️`Proprietary,TD`- 電卓。途中式も教えてくれる。revanced managerからアンロック可能。
+- [Photo math](https://play.google.com/store/apps/details?id=com.microblink.photomath) ⚠️`Proprietary,TD`- 電卓。途中式も教えてくれる。Morpheからアンロック可能。
 
 > [!NOTE]
 > LLMを使うのも一つの手
