@@ -119,7 +119,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 ## 動画
 
-- [YouTube Morphe](https://morphe.software/) ⭐️ `TD`- YouTube Revancedの元貢献者が作成した新たなYouTube非公式アプリ。安定している。広告なし、バックグラウンド再生、PiP、SponsorBlock機能など。非rootユーザーは ReVanced/GmsCore のインストールが必須。
+- [YouTube Morphe](https://morphe.software/) ⭐️ `TD`- YouTube Revancedの元貢献者が作成した新たなYouTube非公式アプリ。安定している。広告なし、バックグラウンド再生、PiP、SponsorBlock機能など。非rootユーザーは [microG GmsCore](https://github.com/MorpheApp/MicroG-RE/) のインストールが必須。
 - [NewTube](https://github.com/aleixrodriala/newtube) `TD`- SmartTubeをベースにした非公式のAndroid向けYouTubeクライアント。UIが公式YouTubeアプリとよく似ている。スマホ・タブレット向けの操作画面に、バックグラウンド再生、ミニプレーヤー、ピクチャーインピクチャー、動画のオフライン保存などを追加。
 - [PipePipe](https://github.com/InfinityLoop1308/PipePipe)⭐️⭐️ - NewPipe のフォーク。アカウントなしでYouTubeやニコニコ、Bilibiliなどが見れる。SponsorBlock機能あり。
 - [nicoid Re](https://github.com/chikuwadon/nicoid-re-patches) `TD` -  現在のニコニコ動画の仕様に対応させたnicoid動画プレイヤー
@@ -255,7 +255,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 ## SNS
 
-- [Twitter Revanced piko](https://github.com/crimera/piko)⭐️`TD` - Twitterアイコンへ変更、下タブの編集、動画ダウンロード、Twitter feature flags、広告やその他迷惑要素の非表示。
+- [Twitter piko](https://github.com/crimera/piko)⭐️`TD` - Twitterアイコンへ変更、下タブの編集、動画ダウンロード、Twitter feature flags、広告やその他迷惑要素の非表示。
 - [SlimSocial for Facebook](https://github.com/rignaneseleo/SlimSocial-for-Facebook) - プライバシーを考慮した軽量なFacebookアプリ。広告ブロック、ダークモード対応。
 - [PixEz flutter](https://github.com/Notsfsssf/pixez-flutter) ⭐️`TD` - Pixiv非公式クライアント。人気順検索、広告ブロック、ユーザーミュート機能あり。UIは公式より良い。
 - [boorusphere](https://github.com/Kropatz/boorusphere) `TD` - Booru系の画像サイトを見るための専用ビューアアプリ
@@ -348,7 +348,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 - [Morphe](https://morphe.software/) ️`TD`⭐️⭐️-アプリパッチャー 外部ソースを利用することで650以上の様々なアプリを改造できる[外部ソース](https://morphe-patches.software/)
 - [Morphe Helper](https://github.com/rushiranpise/helper-for-morphe) `TD`- Morphe Managerから要求された元APKを、APKMirrorやUptodownなどの配布元から探してダウンロードし、確認後にMorpheへ渡すヘルパーアプリ。対応する配布元やバージョンを選べて、VirusTotalスキャンにも対応。
-- [LuckyPatcher](https://www.luckypatchers.com/download/) `Proprietary,TD`⚠️⚠️- アプリを改造できる。広告をなくしたり、いろいろなアプリの有料プランに無料で入ったり出来る。(パッチを当てても動作しないアプリが多い。)マルウェアの危険性があるため、インストール非推奨だが一応紹介。非rootで動作するが、Root限定機能もある。
+- [LuckyPatcher](https://www.luckypatchers.com/download/) `Proprietary,TD`⚠️⚠️- アプリを改造できる。広告をなくしたり、いろいろなアプリの有料プランに無料で入ったり出来る。(パッチを当てても動作しないアプリが多い。)マルウェアの可能性があるため、インストール非推奨だが一応紹介。非rootで動作するが、Root限定機能もある。
 - [APK Explorer&Editor](https://f-droid.org/packages/com.apk.editor/) - アプリを改造できるアプリ。アプリの名前やパッケージ名、アプリ内の表示を変えたり、AndroidManifest.xmlを編集することも可能。
 - [Apktool M](https://t.me/apktool_m) ⚠️`Proprietary,TD`- アプリを改造できるアプリ。Playプロテクトに引っかかるときがあるが、おそらく誤作動。
 - [AntiSplit M](https://github.com/AbdurazaaqMohammed/AntiSplit-M) `TD` - 分割APK（APKS/XAPK/APKM）を単一の通常の.apkに結合し保存。
