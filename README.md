@@ -262,7 +262,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Myinsta](https://t.me/instasmashrepo) `Proprietary,TD`⚠️- Instagram の改造版アプリ。広告ブロックやゴーストモードなど。
 - [InstaEclipse](https://github.com/ReSo7200/InstaEclipse) `TD` - Instagram の広告・アナリティクス削除、ゴーストモード。フィードの不要要素を取り除く Xposed / LSPosed モジュール。
 - [Instagram piko](https://github.com/crimera/piko)  `TD` - Instagram の改造版アプリ。
-- [Infinity](https://github.com/Docile-Alligator/Infinity-For-Reddit?tab=readme-ov-file) `TD` - Reddit クライアント。もちろん英語。Revanced Manager等でアンロック可能。
+- [Infinity for Reddit Morphe](https://morphe-patches.software/?search=infinity+for+reddit#apps:new) `TD` - Reddit クライアント。もちろん英語UI。
 - [Aliucord](https://github.com/Aliucord/Manager/) `TD` - Discord の非公式改造クライアント。UIは公式と同じ。カスタムプラグイン、複製アカウント、AMOLEDブラックテーマ、メッセージお気に入り、翻訳機能など。
 - [Kettu](https://github.com/C0C0B01/Kettu) `TD` - Discord の非公式改造クライアント。Vendetta のフォークである Bunny のさらにフォーク。Aliucord と違い最新。kettuManager からインストール。
 - [Nagram](https://github.com/NextAlone/Nagram) `TD` - NekogramX のフォーク。Telegram の非公式クライアント。翻訳機能あり。
