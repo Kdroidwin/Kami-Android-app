@@ -197,7 +197,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 - [Restoid](https://github.com/hddq/restoid) - Androidのアプリデータや写真・ドキュメントなどを安全にバックアップできる、resticエンジン搭載の高機能バックアップアプリ。重複排除による容量節約、暗号化、差分バックアップ、定期自動バックアップ、部分復元に対応。SFTP・REST Server・Amazon S3互換ストレージ・ローカルストレージなどに保存可能。rootなしでも通常ファイルのバックアップが可能だが、アプリのプライベートデータのバックアップにはroot権限が必要。
 
-- 
+
 ## 音楽
 
 
@@ -256,6 +256,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 ## SNS
 
 - [Twitter piko](https://github.com/crimera/piko)⭐️`TD` - Twitterアイコンへ変更、下タブの編集、動画ダウンロード、Twitter feature flags、広告やその他迷惑要素の非表示。
+- [Squawker](https://github.com/j-fbriere/squawker)  - プライバシー重視のTwitterクライアント、フォローアカウントの時系列フィード、アカウントのグループ管理、ユーザー・ツイート検索、ローカルブックマークを備えている。
 - [SlimSocial for Facebook](https://github.com/rignaneseleo/SlimSocial-for-Facebook) - プライバシーを考慮した軽量なFacebookアプリ。広告ブロック、ダークモード対応。
 - [PixEz flutter](https://github.com/Notsfsssf/pixez-flutter) ⭐️`TD` - Pixiv非公式クライアント。人気順検索、広告ブロック、ユーザーミュート機能あり。UIは公式より良い。
 - [boorusphere](https://github.com/Kropatz/boorusphere) `TD` - Booru系の画像サイトを見るための専用ビューアアプリ
@@ -316,6 +317,9 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Google Camera Ports](https://www.celsoazevedo.com/files/android/google-camera/) `Proprietary,TD`⭐️- Pixel以外にも使える。優秀な補正が可能。[解説](https://smartasw.com/archives/5492)
 - [OSS DocumentScanner](https://github.com/Akylas/OSS-DocumentScanner) ⭐️`TD` - 写真をスキャンしてデータ化する。
 - [vFlatScan mod](https://forum.mobilism.org/search.php?keywords=vflat&sr=topics&sf=titleonly) ⚠️`Proprietary,TD`-スキャナーアプリ 。
+- [FairScan](https://github.com/pynicolas/FairScan) - ドキュメントスキャナー、完全オフラインでの画像処理、書類の自動検出・切り抜き・遠近補正、影の軽減・画像補正、複数ページPDF作成、OCR対応
+
+
 - [ShutterSoundToggle](https://github.com/soralis0912/ShutterSoundToggle) ️`TD` - 日本などで強制されるカメラのシャッター音を、Shizuku経由でオン・オフするAndroidアプリ。root不要で、Android 13以降に対応。
 
 ## OCR
@@ -497,6 +501,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [YohakuLog](https://github.com/Kdroidwin/YohakuLog/) `TD`- 好きなものを何でも記録。メモ。[記録](https://play.google.com/store/apps/details?id=jp.bondavi.likes.global&hl=ja) の代替
 - [Joplin](https://f-droid.org/ja/packages/net.cozic.joplin/) ⭐️- メモアプリ。Markdownも使える。Dropboxを使ってエンドツーエンド暗号化通信で暗号化しながら同期可能。
 - [Obsidian](https://obsidian.md/download)`Proprietary,TD` - 個人の知識管理やノート作成のためのアプリ。Markdown形式対応。
+- [StoryPad](https://github.com/theachoem/storypad) `TD` - オープンソースの日記・ジャーナルアプリ、時系列ベースのエントリー管理、リッチテキスト編集、写真・動画・音声の追加、タグ・ブックマーク・検索、カレンダー・地図表示、オフライン利用も可能。
 - [Orgzly Revived](https://github.com/orgzly-revived/orgzly-android-revived) - モバイル向けのアウトライナー（ノート管理＋ToDoアプリ）
 - [Collabora Office](https://www.collaboraonline.com/collabora-office/) `TD`- Microsoft Office の代替。Microsoft Officeとの高い互換性と操作性を追求している。Android版もあり。LibreOfficeのフォーク。
 - [Markor](https://github.com/gsantner/markor) `TD` - テキストエディタ
