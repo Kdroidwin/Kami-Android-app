@@ -399,7 +399,8 @@ Proton系、Bitwarden、Mullvad VPN　など
 
 
 ## ランチャー関連
-- [Lawnchair](https://lawnchair.app/) `TD`⭐️- Pixel Launcherに似たデザインで、カスタマイズ性をそこそこ重視したランチャー。オープンソース。更新頻度が高い。
+- [Super Launcher](https://github.com/tanujnotes/Supernova) ⭐️ - Nova Launcherを意識した高いカスタマイズ性を持つオープンソースランチャー。広告・トラッキングなしだけでなくインターネット権限なしも重視し、NovaやLawnchairからの移行にも対応。旧名はSupernova
+- [Lawnchair](https://lawnchair.app/) `TD`- Pixel Launcherに似たデザインで、カスタマイズ性をそこそこ重視したランチャー。オープンソース。更新頻度が高い。
 - [Minma icon pack NEXT](https://github.com/Kdroidwin/Minma-Icon-Pack-NEXT) `TD`- アイコンパック。ダークでシンプル。
 - [KWGT](https://play.google.com/store/apps/details?id=org.kustom.widget) `Proprietary,TD`- カスタムウィジェット作成アプリ。
 - [Sukko](https://github.com/sadellie/sukko) `TD`-カスタムウィジェット作成アプリ KWGTのOSS代替
