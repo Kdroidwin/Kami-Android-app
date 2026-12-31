@@ -159,7 +159,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [Torrent Search ](https://github.com/prajwalch/TorrentSearch) - 複数のトラッカーサイトからトレントを検索
 - [KensakuDL](https://github.com/hashierholmes/KensakuDL)`TD` - アニメを検索して複数話をまとめてダウンロードし、オフラインで再生できるAndroidアプリ。アプリ内プレーヤーとダウンロードキューを備える。外部サービスから配信元を取得する。
 - [YTDLnis](https://github.com/deniscerri/ytdlnis) - yt-dlp のGUI版。動画ダウンローダー。SealPlusよりダウンロード設定が豊富。SponsorBlock対応。
-- [PikPak](https://mypikpak.com/en-US) `Proprietary,TD`⚠️⚠️- 6GBまで無料のオンラインクラウドストレージ。torrentサイトのマグネットリンクからアップロードなしで6GBまでダウンロード可能。フォルダごとのダウンロード使わなければウェブ版で代用可能。TorBoxを試すことも推奨する。
+- [piko](https://github.com/NihilDigit/piko) `TD`- pikpakの非公式クライアント。torrentサイトのマグネットリンクからアップロードなしでダウンロード可能(無料プランでは6GBまで)。フォルダごとのダウンロードや複数アカウントも対応。TorBoxを試すことも推奨
 
 ## ファイル関連
 
