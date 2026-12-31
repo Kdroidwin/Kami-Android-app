@@ -712,22 +712,22 @@ Proton系、Bitwarden、Mullvad VPN　など
 ## 有料
 代替できないものは✨️ それ以外はOSS代替やmod等で解決できる。
 - AdGuard `mod`
-- VPN系✨️
+- VPN系  `ProtonVPN Morphe`  `Debrid系`
 - SimpleLogin✨️
 - SMSpool✨️
 - 1DM+ `mod`
-- Poweramp
-- Musicolet `mod`
-- Nova lancher prime
-- FolderSyncPro `mod`
+- Poweramp  `MusicBeatSP`
+- Musicolet `mod` `MusicBeatSP`
+- Nova lancher prime   `Super Launcher`
+- FolderSyncPro `mod`   `Mixplorer`
 - Cryptomator `mod`
-- KWGT Kustom Widget Pro Key
+- KWGT Kustom Widget Pro Key   `Sukko`
 - KLWP Live Wallpaper Pro Key
-- Tasker `mod`
-- BuzzKill `mod`
-- UpNote `mod`
-- オービスガイド
-- ICカードこれひとつ
+- Tasker `mod`  `白い熊 自由作業盤`
+- BuzzKill `mod`  `NotiFilter`
+- UpNote `mod`  `Joplin`
+- オービスガイド ✨️
+- ICカードこれひとつ `SuicaNFC KD`
 
 ## 端末依存
 
