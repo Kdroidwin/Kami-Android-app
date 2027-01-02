@@ -318,6 +318,7 @@ Proton系、Bitwarden、Mullvad VPN　など
 - [OSS DocumentScanner](https://github.com/Akylas/OSS-DocumentScanner) ⭐️`TD` - 写真をスキャンしてデータ化する。
 - [vFlatScan mod](https://forum.mobilism.org/search.php?keywords=vflat&sr=topics&sf=titleonly) ⚠️`Proprietary,TD`-スキャナーアプリ 。
 - [FairScan](https://github.com/pynicolas/FairScan) - ドキュメントスキャナー、完全オフラインでの画像処理、書類の自動検出・切り抜き・遠近補正、影の軽減・画像補正、複数ページPDF作成、OCR対応
+- [GLens KD](https://github.com/Kdroidwin/GLens-KD) ⭐️`TD` - 非公式のGoogle Lensクライアント
 
 
 - [ShutterSoundToggle](https://github.com/soralis0912/ShutterSoundToggle) ️`TD` - 日本などで強制されるカメラのシャッター音を、Shizuku経由でオン・オフするAndroidアプリ。root不要で、Android 13以降に対応。
